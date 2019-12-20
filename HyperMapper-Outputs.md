@@ -1,0 +1,4 @@
+1. First output of the plot_dse.py script: Black Scholes example cropped around valid samples [link](https://github.com/luinardi/hypermapper/blob/spatial/example_outputs/BlackScholes_output_image.pdf).
+2. Second output of the plot_dse.py script: Black Scholes example not cropped [link](https://github.com/luinardi/hypermapper/blob/spatial/example_outputs/all_BlackScholes_output_image.pdf).
+3. Output of the hypermapper.py script: exploration csv file containing [all](https://github.com/luinardi/hypermapper/blob/spatial/example_outputs/BlackScholes_output_data.csv) the sample explored.
+4. Output of the compute_pareto.py script: exploration csv file containing the [Pareto](https://github.com/luinardi/hypermapper/blob/spatial/example_outputs/BlackScholes_output_pareto.csv) found
