@@ -19,7 +19,7 @@ git submodule update --init
 make apps
 ```
 
-If GitHub throws a permission error while updating the submodules, try [adding or updating your GitHub ssh key](https://help.github.com/en/enterprise/2.18/user/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account).
+If GitHub raises a permission error while updating the submodules, try [adding or updating your GitHub ssh key](https://help.github.com/en/enterprise/2.18/user/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account).
 
 ### Setup HyperMapper
 
