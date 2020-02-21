@@ -16,7 +16,7 @@ Note that the parameters can be of different types and must have unique labels. 
 
 ## Real Parameters
 
-A real parameter is a continuous numerical parameter that can assume any value real value within a interval. This parameter is defined by a label, the type, and an array containing the lower and upper limits of the parameter's interval:
+A real parameter is a continuous numerical parameter that can assume any value real value within a interval. This parameter is defined by a label, the parameter type, and an array containing the lower and upper limits of the parameter's interval:
 
 ```
 "input_parameters" : {
@@ -31,7 +31,7 @@ See the [quick-start guide](https://github.com/luinardi/hypermapper/wiki/Quick-S
 
 ## Integer Parameters
 
-An integer parameter is a discrete numerical parameter that can assume any integer value within a specified interval. Like real parameters, this parameter is defined by a label, the type, and an array containing the lower and upper limits of the parameter's interval:
+An integer parameter is a discrete numerical parameter that can assume any integer value within a specified interval. Like real parameters, this parameter is defined by a label, the parameter type, and an array containing the lower and upper limits of the parameter's interval:
 ```
 "input_parameters" : {
     "x3": {
@@ -45,7 +45,7 @@ See the [Branin4 example](https://github.com/luinardi/hypermapper/wiki/Branin4) 
 
 ## Ordinal Parameters
 
-An ordinal parameter is a discrete numerical parameter that can assume any value within an array of ordered possible values. It is important to note that the ordinal parameter assumes an order between consecutive values, i.e., a value is always smaller than its successor. This parameter is defined by a label, the type, and an array  containing the possible values for the parameter. The array of possible values can contain any numerical value, but the values within the array must be ordered:
+An ordinal parameter is a discrete numerical parameter that can assume any value within an array of ordered possible values. It is important to note that the ordinal parameter assumes an order between consecutive values, i.e., a value is always smaller than its successor. This parameter is defined by a label, the parameter type, and an array  containing the possible values for the parameter. The array of possible values can contain any numerical value, but the values within the array must be ordered:
 ```
 "input_parameters" : {
     "x1": {
@@ -58,7 +58,7 @@ See the [CurrinExp example](https://github.com/luinardi/hypermapper/wiki/CurrinE
 
 ## Categorical Parameters
 
-A categorical parameter is a discrete parameter that can assume any value within an array of possible values. Unlike ordinal parameters, the values do not need to be numeric (e.g. can be string or boolean) and there is no order between the possible parameter values. This parameter is defined by a label, the type, and an array containing the possible values for the parameter:
+A categorical parameter is a discrete parameter that can assume any value within an array of possible values. Unlike ordinal parameters, the values do not need to be numeric (e.g. can be string or boolean) and there is no order between the possible parameter values. This parameter is defined by a label, the parameter type, and an array containing the possible values for the parameter:
 ```
 "input_parameters" : {
     "x256": {
