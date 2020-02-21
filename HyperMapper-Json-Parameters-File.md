@@ -307,3 +307,17 @@ Number of random points sampled for the multi-start local search. Used by the "l
   ```bash
   "local_search_starting_points": 10000
   ```
+
+* **local_search_evaluation_limit**: [integer][-1][][-1].   
+the maximum number of function evaluations the local search can perform. If -1, the number of function evaluations will not be limited.
+  Example: 
+  ```bash
+  "local_search_evaluation_limit": -1
+  ```
+
+* **local_search_scalarization_weights**: [array][float][1].   
+weights to use in the scalarization of the optimization objectives. Must match the number of objectives. The sum of the weights should be 1, if it is not, HyperMapper will normalize them to 1.
+  Example: 
+  ```bash
+  "local_search_evaluation_limit": [1]
+  ```
