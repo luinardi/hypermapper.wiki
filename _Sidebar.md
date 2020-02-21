@@ -8,9 +8,15 @@
 
 [[Install HyperMapper]]
 
-[[Parameter Importance]]
+[[Input Parameter Types]]
+
+[[Design of Experiment]]
+
+[[Optimization Methods]]
 
 [[HyperMapper Json Parameters File]]
+
+[[Parameter Importance]]
 
 # Scripts
 
