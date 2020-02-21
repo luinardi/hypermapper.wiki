@@ -56,9 +56,6 @@ the maximum number of function evaluations the local search can perform. If -1, 
   Example: 
   ```bash
   "local_search_evaluation_limit": 5000
-  ```
-
-**Note:** HyperMapper uses local search internally to optimize the acquisition function of the bayesian optimization method. Changing the values for these hyperparameters will also impact the bayesian optimization method. Higher values for these hyperparameters will lead to better results, but longer optimization time.
 
 HyperMapper's local search optimization also supports multi-objective optimization. In order to optimize multiple objectives, the user must manually specify the weight given to each objective. The scalarization method used can also be selected.
 
@@ -75,3 +72,7 @@ The scalarization method used for scalarizing objectives in a multi-objective se
   ```bash
   "scalarization_method": "tchebyshev"
   ```
+
+  ```
+
+**Note:** HyperMapper uses local search internally to optimize the acquisition function of the bayesian optimization method. Changing the values for these hyperparameters will also impact the bayesian optimization method. Higher values for these hyperparameters will lead to better results, but longer optimization time.
