@@ -237,7 +237,7 @@ The output file containing the Pareto points explored by HyperMapper.
   "output_pareto_file": "BlackScholes_output_pareto.csv"
   ```
 * **design_of_experiment**: [object].   
-Before starting the optimization phase, HyperMapper samples the space using one method between random, standard latin hypercube and k latin hypercube (see (Swiler et Al, 2012, SANDIA National Lab, Surrogate models for mixed discrete-continuous variables, for more information. The type of sampling and how many times it samples the space is declared here. 
+Before starting the optimization phase, HyperMapper samples the space using one method between random, standard latin hypercube and [k latin hypercube](https://cfwebprod.sandia.gov/cfdocs/CompResearch/docs/MixedSurrSAND2012-0491.pdf). The type of sampling and how many times it samples the space is declared here. If grid_search is used, the number_of_samples field is ignored and all possible parameter combinations are sampled instead. If grid_search is used, HyperMapper will automatically set the number of optimization iterations to 0.
   * **doe_type**: ["random sampling"|"standard latin hypercube"|"k latin hypercube"]["grid_search"]. 
 Type of warmup sampling.    
   Example: 
