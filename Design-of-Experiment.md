@@ -1,27 +1,13 @@
 When using Bayesian Optimization, HyperMapper always starts its optimization with a Design of Experiment (DoE) phase. In the DoE phase, HyperMapper selects a number of samples to evaluate in order to initialize its models, before starting the bayesian optimization loop. How HyperMapper chooses the points to explore during DoE depends on the type of DoE used. Currently, HyperMapper supports four different DoE methods: **Random Sampling**, **Standard Latin Hypercube**, **K Latin Hypercube**, and **Grid Search**. The DoE method used and the number of samples drawn during the DoE phase are controlled by the ```design_of_experiment``` field in the [json file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File):
 
-* **design_of_experiment**: [object].   
-Before starting the optimization phase, HyperMapper samples the space using one method between random, standard latin hypercube and [k latin hypercube](https://cfwebprod.sandia.gov/cfdocs/CompResearch/docs/MixedSurrSAND2012-0491.pdf). The type of sampling and how many times it samples the space is declared here. 
-  * **doe_type**: ["random sampling"|"standard latin hypercube"|"k latin hypercube"]["grid_search"]. 
-Type of warmup sampling.    
-  Example: 
-    ```bash
-    "doe_type": "standard latin hypercube"
-    ```
-  * **number_of_samples**: [integer][10] 
-  Number of samples used to warmup the active learning phase.    
-  Example: 
-    ```bash
-    "number_of_samples": 100
-    ```
-
-  Ensemble example: 
   ```bash
   "design_of_experiment": {
       "doe_type": "random sampling",
       "number_of_samples": 1000
     }
   ```
+
+```number_of_samples``` can be any positive integer, while ```doe_type``` can be one of ```random sampling, standard latin hypercube, k latin hypercube, grid_search```
 
 ## Grid Search DoE
 
