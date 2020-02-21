@@ -15,7 +15,7 @@ The ```number_of_samples``` field can be any positive integer. For more details,
 
 ## Grid Search DoE
 
-The grid search DoE has a different behavior compared to the other design of experiment methods. First, the grid search can only be used as a standalone method of exploring the input parameter space. If grid search is used as design of experiment, HyperMapper will automatically set the number of bayesian optimization iterations to 0. Second, grid search always explores all of the possible parameter combinations in the search space, ignoring the ```number_of_samples``` field in the ```design_of_experiment``` object. Note that this can lead to a very large number of function evaluations, depending on the size of the parameter space.
+The grid search DoE has a different behavior compared to the other DoE methods of HyperMapper. The grid search method is not used to initialize HyperMapper's models, instead, it is meant to be used as standalone method of exploring the parameter space. When grid search is selected as DoE, HyperMapper will ignore the ```number_of_samples``` field and instead explore all of the possible parameter combinations in the search space. Because of this, if grid search is used as DoE, HyperMapper will automatically set the number of bayesian optimization iterations to 0. Grid search should be used only for small search spaces, otherwise the number of parameter combinations can lead to excessively long optimization times.
 
 **Note.** For real parameters, grid search will discretize the parameter range into 10 equally spaced values. If a different discretization is preferred, we recommend encoding the real parameter as an ordinal or categorical parameter instead.
 
