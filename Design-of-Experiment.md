@@ -1,7 +1,7 @@
 HyperMapper currently supports four different optimization methods: **Random Sampling**, **Standard Latin Hypercube**, **K Latin Hypercube**, and **Grid Search**. With the exception of grid search, these methods are used in the beginning of optimization to initialize HyperMapper's models. The design of experiment method used and the number of samples drawn during the design of experiment phase are controlled by the ```design_of_experiment``` field in the [json file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File):
 
 * **design_of_experiment**: [object].   
-Before starting the optimization phase, HyperMapper samples the space using one method between random, standard latin hypercube and k latin hypercube (see (Swiler et Al, 2012, SANDIA National Lab, Surrogate models for mixed discrete-continuous variables, for more information. The type of sampling and how many times it samples the space is declared here. 
+Before starting the optimization phase, HyperMapper samples the space using one method between random, standard latin hypercube and [k latin hypercube](https://cfwebprod.sandia.gov/cfdocs/CompResearch/docs/MixedSurrSAND2012-0491.pdf). The type of sampling and how many times it samples the space is declared here. 
   * **doe_type**: ["random sampling"|"standard latin hypercube"|"k latin hypercube"]["grid_search"]. 
 Type of warmup sampling.    
   Example: 
