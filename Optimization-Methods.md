@@ -9,7 +9,7 @@ To use local search instead, add to the json scenario file:
   "optimization_method": "local_search"
   ```
 
-The interface for both optimization methods is identical, simply changing the ```optimization_method``` will change the method used by HyperMapper. However, each method has additional optional hyperparameters that can be tuned using the json scenario file. The key hyperparameters of each optimization method are outlined below, a full description of all hyperparameters can be found [here](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File).
+The interface for both optimization methods is identical, simply change the ```optimization_method``` field to change the optimization method used by HyperMapper. However, each method has additional optional hyperparameters that can be tuned using the json scenario file. The key hyperparameters of each optimization method are outlined below, a full description of all hyperparameters can be found [here](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File).
 
 ## Bayesian Optimization with Random Scalarizations
 
