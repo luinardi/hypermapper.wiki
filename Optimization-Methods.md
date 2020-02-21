@@ -1,8 +1,11 @@
 HyperMapper currently supports two different optimization methods: **Bayesian Optimization with Random Scalarizations** and **Local Search**. The optimization method used is defined by the ```optimization_method``` field in the [json file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File). By default, HyperMapper will use Bayesian Optimization (internally called "random scalarizations"):
 
-```
-"optimization_method": "random_scalarizations"
-```
+**optimization_method**: ["random_scalarizations", "local_search"]["random_scalarizations"].   
+Which method HyperMapper should use for optimization. For now, "local_search" supports only single-objective optimization. "pareto_based_active_learning" supports two-objective optimization only. "random_scalarizations" support any number of objectives.
+  Example: 
+  ```bash
+  "optimization_method": "random_scalarizations"
+  ```
 
 The interface for both optimization methods is identical, simply changing the ```optimization_method``` will change the method used by HyperMapper. However, each method has additional optional hyperparameters that can be tuned using the json scenario file. The key hyperparameters of each optimization method are outlined below, a full description of all hyperparameters can be found [here](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File).
 
