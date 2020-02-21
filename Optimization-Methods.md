@@ -33,7 +33,7 @@ It is also possible to tell HyperMapper to focus its search on a specific portio
 
 ## Local Search
 
-Local search is a lightweight optimization method, recommended when the black-box function is cheap to evaluate. HyperMapper implements a best-improvement multi-start local search algorithm. The algorithm randomly samples 10,000  points and starts best-improvement local searches on the best 10 points found. The initial number of random samples and the number of local searches started can be controlled in the json file:
+Local search is a lightweight optimization method, recommended when the black-box function is cheap to evaluate. HyperMapper implements a best-improvement multi-start local search algorithm. The algorithm randomly samples 10,000  points and starts best-improvement local searches on the best 10 points found. The initial number of random samples, the number of local searches started, and the number of maximum black-box function evaluations performed can be controlled in the json file:
 
 * **local_search_starting_points**: [integer][10].   
 Number of starting points for the multi-start local search. Used by the "local_search" and "random_scalarizations" optimizers.
@@ -49,18 +49,15 @@ Number of random points sampled for the multi-start local search.
   "local_search_starting_points": 5000
   ```
 
-**Note:** HyperMapper uses local search internally to optimize the acquisition function of the bayesian optimization method. Changing the values for the local search hyperparameters will also impact the bayesian optimization method. 
-
-The total number of black-box evaluations performed by the local search can also be controlled in the json:
-
 * **local_search_evaluation_limit**: [integer][-1][][-1].   
 the maximum number of function evaluations the local search can perform. If -1, the number of function evaluations will not be limited.
   Example: 
   ```bash
   "local_search_evaluation_limit": 5000
 
+**Note:** HyperMapper uses local search internally to optimize the acquisition function of the bayesian optimization method. Changing the values for the local search hyperparameters will also impact the bayesian optimization method.
 
-The local search can also be used in a multi-objective setting. In this case, the weights given to each objective must be defined in the json:
+The local search can also be used in  a multi-objective setting by defining scalarization weights for each objective in the json:
 
 * **local_search_scalarization_weights**: [array][float][1].   
 weights to use in the scalarization of the optimization objectives. Must match the number of objectives. The sum of the weights should be 1, if it is not, HyperMapper will normalize them to 1.
