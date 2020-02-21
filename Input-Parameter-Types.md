@@ -45,7 +45,7 @@ See the [Branin4 example](https://github.com/luinardi/hypermapper/wiki/Branin4) 
 
 ## Ordinal Parameters
 
-An ordinal parameter is a discrete numerical parameter that can assume any value within an array of ordered possible values. It is important to note that the ordinal parameter denotes an order between consecutive values, where a value is always smaller than its successor. This parameter is defined by a label, the type, and an array  containing the possible values for the parameter. The array of possible values can contain any numerical value, but the values within the array must be ordered:
+An ordinal parameter is a discrete numerical parameter that can assume any value within an array of ordered possible values. It is important to note that the ordinal parameter assumes an order between consecutive values, i.e., a value is always smaller than its successor. This parameter is defined by a label, the type, and an array  containing the possible values for the parameter. The array of possible values can contain any numerical value, but the values within the array must be ordered:
 ```
 "input_parameters" : {
     "x1": {
