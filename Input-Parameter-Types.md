@@ -32,25 +32,25 @@ See the [Branin4 example](https://github.com/luinardi/hypermapper/wiki/Branin4) 
 ## Ordinal Parameters
 
 An ordinal parameter is a discrete numerical parameter that can assume any value within an array of ordered possible values. It is important to note that the ordinal parameter denotes an order between consecutive values, where a value is always smaller than its successor. This parameter is defined by a label, the type, and an array  containing the possible values for the parameter. The array of possible values can contain any numerical value, but the values within the array must be ordered:
-
+```
 "input_parameters" : {
     "x1": {
         "parameter_type" : "ordinal",
         "values" : [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]
     },
 }
-
+```
 See the [CurrinExp example](https://github.com/luinardi/hypermapper/wiki/CurrinExp) for a complete optimization example using ordinal input parameters.
 
 ## Categorical Parameters
 
 A categorical parameter is a discrete parameter that can assume any value within an array of possible values. Unlike the ordinal parameter, the values do not need to be numeric (e.g. can be string or boolean) and there is no order between the possible parameter values. This parameter is defined by a label, the type, and an array containing the possible values for the parameter:
-
+```
 "input_parameters" : {
     "x256": {
       "parameter_type" : "categorical",
       "values" : ["false", "true"],
     }
 }
-
+```
 Note that the values in the array of possible values must be strings, even if numerical values are used, they must be written as a string (e.g. "0"). See the [Spatial Use Case](https://github.com/luinardi/hypermapper/wiki/The-Spatial-Use-Case) for a complete optimization example using categorical input parameters.
