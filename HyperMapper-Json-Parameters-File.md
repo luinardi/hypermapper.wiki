@@ -238,7 +238,7 @@ The output file containing the Pareto points explored by HyperMapper.
   ```
 * **design_of_experiment**: [object].   
 Before starting the optimization phase, HyperMapper samples the space using one method between random, standard latin hypercube and k latin hypercube (see (Swiler et Al, 2012, SANDIA National Lab, Surrogate models for mixed discrete-continuous variables, for more information. The type of sampling and how many times it samples the space is declared here. 
-  * **doe_type**: ["random sampling"|"standard latin hypercube"|"k latin hypercube"]["random sampling"]. 
+  * **doe_type**: ["random sampling"|"standard latin hypercube"|"k latin hypercube"]["grid_search"]. 
 Type of warmup sampling.    
   Example: 
     ```bash
