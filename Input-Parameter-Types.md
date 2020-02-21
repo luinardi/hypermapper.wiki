@@ -1,4 +1,15 @@
-HyperMapper supports four different parameter types in its search space: **Real**, **Integer**, **Ordinal**, and **Categorical**. Each of these parameters is defined in the [json scenario file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File) by a unique label, the parameter type, and the possible values for the parameter. An explanation on how to define each parameter type is presented below.
+HyperMapper supports four different parameter types in its search space: **Real**, **Integer**, **Ordinal**, and **Categorical**. Each of these parameters is defined in the [json scenario file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File) by a unique label, the parameter type, and the possible values for the parameter:
+
+```
+"input_parameters" : {
+    "label": {
+        "parameter_type" : type,
+        "values" : values
+    }
+}
+```
+
+An explanation on how to define each parameter type is presented below.
 
 ## Real Parameters
 
