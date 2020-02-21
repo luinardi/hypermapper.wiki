@@ -287,7 +287,7 @@ An array of integer with the limits of the bounding boxes, either two elements o
   ```
 
 * **optimization_method**: ["random_scalarizations", "local_search"]["random_scalarizations"].   
-Which method HyperMapper should use for optimization. For now, "local_search" supports only single-objective optimization. "pareto_based_active_learning" supports two-objective optimization only. "random_scalarizations" support any number of objectives.
+Which method HyperMapper should use for optimization. Which method HyperMapper should use for optimization. All methods support multi-objective optimization.
   Example: 
   ```bash
   "optimization_method": "random_scalarizations"
