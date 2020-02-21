@@ -31,7 +31,7 @@ See the [quick-start guide](https://github.com/luinardi/hypermapper/wiki/Quick-S
 
 ## Integer Parameters
 
-An integer parameter is a discrete numerical parameter that can assume any integer value within a specified interval. Like the real parameter, this parameter is defined by a label, the type, and an array containing the lower and upper limits of the parameter's interval:
+An integer parameter is a discrete numerical parameter that can assume any integer value within a specified interval. Like real parameters, this parameter is defined by a label, the type, and an array containing the lower and upper limits of the parameter's interval:
 ```
 "input_parameters" : {
     "x3": {
@@ -58,7 +58,7 @@ See the [CurrinExp example](https://github.com/luinardi/hypermapper/wiki/CurrinE
 
 ## Categorical Parameters
 
-A categorical parameter is a discrete parameter that can assume any value within an array of possible values. Unlike the ordinal parameter, the values do not need to be numeric (e.g. can be string or boolean) and there is no order between the possible parameter values. This parameter is defined by a label, the type, and an array containing the possible values for the parameter:
+A categorical parameter is a discrete parameter that can assume any value within an array of possible values. Unlike ordinal parameters, the values do not need to be numeric (e.g. can be string or boolean) and there is no order between the possible parameter values. This parameter is defined by a label, the type, and an array containing the possible values for the parameter:
 ```
 "input_parameters" : {
     "x256": {
