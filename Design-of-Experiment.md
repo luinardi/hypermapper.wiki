@@ -1,4 +1,4 @@
-When using Bayesian Optimization, HyperMapper always starts its optimization with a Design of Experiment (DoE) phase. In the DoE phase, HyperMapper selects a number of samples to evaluate in order to initialize its models, before starting the bayesian optimization loop. How HyperMapper chooses the points to explore during DoE depends on the type of DoE used. Currently, HyperMapper supports four different DoE methods: **Random Sampling**, **Standard Latin Hypercube**, **K Latin Hypercube**, and **Grid Search**. The DoE method used and the number of samples drawn during the DoE phase are controlled by the ```design_of_experiment``` field in the [json file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File):
+When using Bayesian Optimization, HyperMapper always starts its optimization with a Design of Experiment (DoE) phase. In the DoE phase, HyperMapper selects a number of samples to evaluate in order to initialize its models, before starting the bayesian optimization loop. How HyperMapper chooses the points to explore during DoE depends on the type of DoE used. Currently, HyperMapper supports four different DoE methods: **Random Sampling**, **Standard Latin Hypercube**, **K Latin Hypercube**, and **Grid Search**. The DoE method used and the number of samples drawn during the DoE phase are controlled by the ```design_of_experiment``` field in the [json scenario file](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File):
 
   ```bash
   "design_of_experiment": {
@@ -6,8 +6,12 @@ When using Bayesian Optimization, HyperMapper always starts its optimization wit
       "number_of_samples": 1000
     }
   ```
-
-```number_of_samples``` can be any positive integer, while ```doe_type``` can be one of ```random sampling, standard latin hypercube, k latin hypercube, grid_search```
+In HyperMapper's json schema, the DoE methods are called:
+* ```random sampling```
+* ```standard latin hypercube```
+* ```k latin hypercube```
+* ```grid_search```
+The ```number_of_samples``` field can be any positive integer. For more details, see the [Json Parameters](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File) page.
 
 ## Grid Search DoE
 
