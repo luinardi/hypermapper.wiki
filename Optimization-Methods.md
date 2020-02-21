@@ -65,4 +65,4 @@ weights to use in the scalarization of the optimization objectives. Must match t
   ```
 
 
-**Note:** HyperMapper uses local search internally to optimize the acquisition function of the bayesian optimization method. Changing the values for the local search hyperparameters will also impact the bayesian optimization method.
+**Note:** HyperMapper uses local search internally to optimize the acquisition function of the Bayesian Optimization method. Changing the values for the local search hyperparameters will also impact the Bayesian Optimization method.
