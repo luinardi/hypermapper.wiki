@@ -2,14 +2,17 @@ HyperMapper supports four different parameter types in its search space: **Real*
 
 ```
 "input_parameters" : {
-    "label": {
-        "parameter_type" : type,
-        "values" : values
+    "label1": {
+        "parameter_type" : type1,
+        "values" : values1
+    },
+    "label2": {
+        "parameter_type" : type2,
+        "values" : values2
     }
 }
 ```
-
-An explanation on how to define each parameter type is presented below.
+Note that the parameters can be of different types and must have unique labels. An explanation and examples on how to define each parameter type are presented below.
 
 ## Real Parameters
 
