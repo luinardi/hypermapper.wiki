@@ -67,4 +67,4 @@ A categorical parameter is a discrete parameter that can assume any value within
     }
 }
 ```
-Note that the values in the array of possible values must be strings, even if numerical values are used, they must be written as a string (e.g. "0"). See the [Spatial Use Case](https://github.com/luinardi/hypermapper/wiki/The-Spatial-Use-Case) for a complete optimization example using categorical input parameters.
+Note that the values in the array of possible values must be strings, numerical values must be written as strings in this parameter (e.g. "0" instead of 0). See the [Spatial Use Case](https://github.com/luinardi/hypermapper/wiki/The-Spatial-Use-Case) for a complete optimization example using categorical input parameters.
