@@ -25,7 +25,7 @@ Type of warmup sampling.
 
 ## Grid Search Design of Experiment
 
-There are a couple of differences between grid search and the other design of experiment methods. First, the grid search can only be used as a standalone method of exploring the input parameter space. If grid search is used as design of experiment, HyperMapper will automatically set the number of bayesian optimization iterations to 0. Second, grid search always explores all of the possible parameter combinations in the search space, ignoring the ```number_of_samples``` field in the ```design_of_experiment``` object. Note that this can lead to a very large number of function evaluations, depending on the size of the parameter space.
+The grid search design of experiment has a different behavior compared to the other design of experiment methods. First, the grid search can only be used as a standalone method of exploring the input parameter space. If grid search is used as design of experiment, HyperMapper will automatically set the number of bayesian optimization iterations to 0. Second, grid search always explores all of the possible parameter combinations in the search space, ignoring the ```number_of_samples``` field in the ```design_of_experiment``` object. Note that this can lead to a very large number of function evaluations, depending on the size of the parameter space.
 
 **Note.** For real parameters, grid search will discretize the parameter range into 10 equally spaced values. If a different discretization is preferred, we recommend encoding the real parameter as an ordinal or categorical parameter instead.
 
