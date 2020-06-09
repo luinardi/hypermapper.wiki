@@ -37,4 +37,4 @@ bin/spatial GEMM --hypermapper --synth --vv --fpga=ZCU
 
 Spatial apps should live in spatial-quickstart/src/main/scala
 
-After the script finishes, the result of the optimization will be saved in `spatial/gen/<benchmark>/hypermapper_logfile.csv`. E.g., for GEMM, the results will be saved in `spatial/gen/GEMM/hypermapper_logfile.csv`.
+After the script finishes, the result of the optimization will be saved in `spatial/gen/<benchmark>/<benchmark>_output_dse_samples.csv`. E.g., for GEMM, the results will be saved in `spatial/gen/GEMM/GEMM_output_dse_samples.csv`.
