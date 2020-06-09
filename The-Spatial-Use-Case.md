@@ -1,22 +1,21 @@
-This page explains how to run HyperMapper with the Spatial language (https://github.com/stanford-ppl/spatial). Here Spatial is the program that calls HyperMapper. HyperMapper replies with the points that have to be run by Spatial. Both software are writing on stdio and stdout and following a precise protocol of communication, like explained [here](https://github.com/luinardi/hypermapper_dev/wiki/Client%E2%80%90Server-Mode). This is what in HyperMapper terminology is called "client-server mode". The developer responsible for Spatial is Matt Feldman (mattfel@stanford.edu).
+This page explains how to run HyperMapper with the Spatial language (https://github.com/stanford-ppl/spatial). Here Spatial is the program that calls HyperMapper. HyperMapper replies with the points that have to be run by Spatial. Both software are writing on stdio and stdout and following a precise protocol of communication, like explained [here](https://github.com/luinardi/hypermapper_dev/wiki/Client%E2%80%90Server-Mode). This is what in HyperMapper terminology is called "client-server mode". The developer responsible for Spatial is Matt Feldman (mattfel@pm.me).
 
 ### Setup Spatial
 
-We provide a quick installation setup for HyperMapper here, for more details check the Spatial [repo](https://github.com/stanford-ppl/spatial).
+We provide a quick installation setup for HyperMapper here.  We recommend you use the `dse` branch of [spatial-quickstart](https://github.com/stanford-ppl/spatial-quickstart).
 
 First, install the following Spatial dependencies:
-* [Scala SBT](http://www.scala-sbt.org/)
-* [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [Integer Set Library](http://isl.gforge.inria.fr/)
-* [Git LFS](https://git-lfs.github.com/)
+* [Scala SBT](http://www.scala-sbt.org/) - `sudo apt-get install sbt`
+* [Java JDK 8(http://www.oracle.com/technetwork/java/javase/downloads/index.html) - `sudo apt-get install openjdk-8-jdk`
+* [Integer Set Library](http://isl.gforge.inria.fr/) - `sudo apt-get install isl`
 
 Then, install Spatial and checkout the dse branch: 
 ```bash
-git clone https://github.com/stanford-ppl/spatial.git
-cd spatial
-git checkout issue140_dse
+git clone https://github.com/stanford-ppl/spatial-quickstart
+cd spatial-quickstart
+git checkout dse
 git submodule update --init
-make apps
+export SPATIAL_HOME=`pwd`
 ```
 
 If GitHub raises a permission error while updating the submodules, try [adding or updating your GitHub ssh key](https://help.github.com/en/enterprise/2.18/user/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account).
@@ -33,11 +32,9 @@ This variable is mandatory for this use case, Spatial will use it to call HyperM
 
 Then run one of Spatial's benchmarks with HyperMapper:  
 ```bash
-bin/spatial BlackScholes --hypermapper --sim --vv --fpga=ZCU
+bin/spatial GEMM --hypermapper --synth --vv --fpga=ZCU
 ```
 
-The supported Spatial benchmarks are:
-* BlackScholes
-* DotProduct
+Spatial apps should live in spatial-quickstart/src/main/scala
 
-After the script finishes, the result of the optimization will be saved in `spatial/gen/benchmark/benchmark_output_dse_samples.csv`. E.g., for BlackScholes, the results will be saved in `spatial/gen/blackscholes_output_dse_samples.csv`.
+After the script finishes, the result of the optimization will be saved in `spatial/gen/<benchmark>/<benchmark>_output_dse_samples.csv`. E.g., for GEMM, the results will be saved in `spatial/gen/GEMM/GEMM_output_dse_samples.csv`.
