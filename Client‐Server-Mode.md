@@ -33,9 +33,9 @@ Upon receiving this message, the client must compute the function values at the 
 
 ```
 x1,x2,Value
-9,0,5.8,2.0
-9,2,1.2,3.0
-5,1,12.7,4.0
+9,0,5.8
+9,2,1.2
+5,1,12.7
 ```
 This protocol continues for the number of iterations specified by the client in the configuration file:
 ```
