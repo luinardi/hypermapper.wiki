@@ -6,7 +6,7 @@ export HYPERMAPPER_HOME=/path/to/hypermapper
 ```
 
 Note that: 
-* if HYPERMAPPER_HOME is not set up then "." will be used. HYPERMAPPER_HOME is useful when calling HyperMapper from another software like it is usual in [interactive mode](https://github.com/luinardi/hypermapper/wiki/Interactive-Mode). 
+* if HYPERMAPPER_HOME is not set up then "." will be used. HYPERMAPPER_HOME is useful when calling HyperMapper from another software like it is usual in [Client-Server mode](https://github.com/luinardi/hypermapper/wiki/Client-Server-Mode). 
 
 ### Using HyperMapper
 
