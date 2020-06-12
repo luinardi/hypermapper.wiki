@@ -30,9 +30,7 @@ In general, the use of Conda is recommended because it provides user-friendly ac
 
 * **anaconda3-4.4.0** (for Python 3, Numpy, Matplotlib, etc.). To avoid to have conflicts with different versions of python use pyenv (https://github.com/pyenv/pyenv or http://geek.oops.jp/2016/01/10/how-to-install-pyenv/): 
 
-   `[TBD]`
-
-   Otherwise you can also directly install Anaconda from [here](https://conda.io/docs/user-guide/install/index.html).
+   You can directly install Anaconda from [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
 
 ### Optional Dependencies:
 These dependencies are not needed unless you are an advanced user. 
