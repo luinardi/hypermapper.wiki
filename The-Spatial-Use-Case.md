@@ -13,13 +13,12 @@ First, install the following Spatial dependencies:
 Then, install Spatial and checkout the dse branch: 
 ```bash
 git clone https://github.com/stanford-ppl/spatial-quickstart
-cd spatial-quickstart
+cd spatial-quickstart/
+export SPATIAL_HOME=`pwd`
+mkdir dse_hm
 git checkout dse
 git submodule update --init
-export SPATIAL_HOME=`pwd`
 ```
-
-If GitHub raises a permission error while updating the submodules, try [adding or updating your GitHub ssh key](https://help.github.com/en/enterprise/2.18/user/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account).
 
 ### Setup HyperMapper
 
@@ -31,11 +30,22 @@ export HYPERMAPPER_HOME=/path/to/hypermapper
 ``` 
 This variable is mandatory for this use case, Spatial will use it to call HyperMapper.
 
-Then run one of Spatial's benchmarks with HyperMapper:  
+### Compile app and call HyperMapper DSE
+
+This branch conveniently contains a GEMM example, annotated with 13 DSE parameters.
 ```bash
-bin/spatial GEMM --hypermapper --synth --vv --fpga=ZCU
+bin/spatial GEMM --tune --hypermapper --synth --fpga=ZCU --hypermapper_doeSamples=14 --hypermapper_iters=20
 ```
 
-Spatial apps should live in spatial-quickstart/src/main/scala
+In general, Spatial apps should live in spatial-quickstart/src/main/scala
 
 After the script finishes, the result of the optimization will be saved in `spatial/gen/<benchmark>/<benchmark>_output_dse_samples.csv`. E.g., for GEMM, the results will be saved in `spatial/gen/GEMM/GEMM_output_dse_samples.csv`.
+
+### Visualize Pareto for Slices vs Cycles
+```bash
+cd $HYPERMAPPER_HOME
+python scripts/compute_pareto.py $SPATIAL_HOME/dse_hm/GEMM.json 
+python scripts/plot_dse.py $SPATIAL_HOME/spatial-quickstart/dse_hm/GEMM.json 
+cd $SPATIAL_HOME/gen/GEMM/
+```
+A pareto front plot will be stored as `all_GEMM_output_pareto.pdf` in the app's generated directory. 
