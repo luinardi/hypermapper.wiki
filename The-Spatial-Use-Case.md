@@ -6,7 +6,7 @@ We provide a quick installation setup for HyperMapper here.  We recommend you us
 
 First, install the following Spatial dependencies:
 * [Scala SBT](http://www.scala-sbt.org/) - `sudo apt-get install sbt`
-* [Java JDK 8(http://www.oracle.com/technetwork/java/javase/downloads/index.html) - `sudo apt-get install openjdk-8-jdk`
+* [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - `sudo apt-get install openjdk-8-jdk`
 * [Integer Set Library](http://isl.gforge.inria.fr/) - `sudo apt-get install isl`
 * Python 3 - Make sure `python` points to python3 and not python2
 
