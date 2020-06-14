@@ -5,9 +5,8 @@ In general, the use of Conda is recommended because it provides user-friendly ac
 
 You can directly install Anaconda from [here](https://conda.io/docs/user-guide/install/index.html). For Linux, you can install with:
 
-`wget https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh`
-
-`bash Anaconda3-2020.02-Linux-x86_64.sh`
+`wget https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh
+bash Anaconda3-2020.02-Linux-x86_64.sh`
 
 Then reload the terminal for the changes to take effect.
 
