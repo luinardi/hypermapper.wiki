@@ -1,3 +1,17 @@
+### Dependencies: 
+In general, the use of Conda is recommended because it provides user-friendly access to a wealth of packages from the scientific Python ecosystem. Conda is a good default choice in Linux and OSX. Tested and preferred install anaconda3-4.8.3, other versions of anaconda3 should just work. 
+
+* **anaconda3-4.8.3** (for Python 3, Numpy, Matplotlib, etc.).
+
+You can also directly install Anaconda from [here](https://conda.io/docs/user-guide/install/index.html). For Linux, you can install with:
+
+`wget https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh`
+
+`bash Anaconda3-2020.02-Linux-x86_64.sh`
+
+Then reload the terminal for the changes to take effect.
+
+
 ### Install: 
 ```bash
 git clone https://github.com/luinardi/hypermapper.git
@@ -24,13 +38,6 @@ sys.path.append('scripts')
 ```
 
 Note that updating the PYTHONPATH during runtime will cause the changes to be reverted after execution.
-
-### Dependencies: 
-In general, the use of Conda is recommended because it provides user-friendly access to a wealth of packages from the scientific Python ecosystem. Conda is a good default choice in Linux and OSX. Tested and preferred install anaconda3-4.4.0, other versions of anaconda3 should just work. 
-
-* **anaconda3-4.4.0** (for Python 3, Numpy, Matplotlib, etc.). To avoid to have conflicts with different versions of python use pyenv (https://github.com/pyenv/pyenv or http://geek.oops.jp/2016/01/10/how-to-install-pyenv/): 
-
-   You can directly install Anaconda from [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
 
 ### Optional Dependencies:
 These dependencies are not needed unless you are an advanced user. 
