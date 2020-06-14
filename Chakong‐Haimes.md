@@ -34,10 +34,7 @@ The following is what needs to be specified as a json syntax to run Chakong-Haim
     "application_name": "chakong_haimes",
     "optimization_objectives": ["f1_value", "f2_value"],
     "feasible_output": {
-        "enable_feasible_predictor": true,
-        "name": "Valid",
-        "true_value": "True",
-        "false_value": "False"
+        "enable_feasible_predictor": true
     },
     "optimization_iterations": 50,
     "input_parameters" : {
