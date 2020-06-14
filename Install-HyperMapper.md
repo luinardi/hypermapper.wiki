@@ -3,7 +3,7 @@ In general, the use of Conda is recommended because it provides user-friendly ac
 
 * **anaconda3-4.8.3** (for Python 3, Numpy, Matplotlib, etc.).
 
-You can also directly install Anaconda from [here](https://conda.io/docs/user-guide/install/index.html). For Linux, you can install with:
+You can directly install Anaconda from [here](https://conda.io/docs/user-guide/install/index.html). For Linux, you can install with:
 
 `wget https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh`
 
