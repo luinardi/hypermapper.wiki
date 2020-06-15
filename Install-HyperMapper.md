@@ -25,7 +25,7 @@ Anaconda will request that you agree to the terms of service, choose a path for 
 If you already have Anaconda, we recommend creating a new environment for HyperMapper. This can be done with:
 
 ```
-conda create -n <env_name> anaconda python=3
+conda create -n <env_name> anaconda python=3.7
 conda activate
 ```
 
