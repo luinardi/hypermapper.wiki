@@ -26,7 +26,7 @@ If you already have Anaconda, we recommend creating a new environment for HyperM
 
 ```
 conda create -n <env_name> anaconda python=3.7
-conda activate
+conda activate <env_name>
 ```
 
 #### Additional dependencies
