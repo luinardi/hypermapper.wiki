@@ -18,7 +18,11 @@ wget https://repo.anaconda.com/archive/Anaconda3-2020.02-MacOSX-x86_64.sh
 bash Anaconda3-2020.02-Linux-x86_64.sh
 ````
 
-Anaconda will request that you agree to the terms of service, choose a path for the installation, and ask whether you wish to initialize Anaconda. We recommend answering 'yes' to the initialization. Then reload the terminal for the changes to take effect. 
+Anaconda will request that you agree to the terms of service, choose a path for the installation, and ask whether you wish to initialize Anaconda. We recommend answering 'yes' to the initialization. Then reload the terminal for the changes to take effect:
+
+```
+bash
+``` 
 
 #### If you already have Anaconda
 
