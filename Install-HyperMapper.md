@@ -41,6 +41,20 @@ HyperMapper also requires the GPy package. You can install GPy with:
 conda install -c conda-forge gpy
 ```
 
+#### Manually installing dependencies
+
+If you prefer to install dependencies manually with pip, you can use:
+
+```
+pip install numpy
+pip install matplotlib
+pip install ply 
+pip install jsonschema 
+pip install pandas 
+pip install sklearn 
+pip install ply
+pip install gpy
+```
 
 ### Install: 
 ```bash
