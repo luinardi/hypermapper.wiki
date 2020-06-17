@@ -56,7 +56,7 @@ pip install ply
 pip install gpy
 ```
 
-### Install: 
+### Install HyperMapper: 
 ```bash
 git clone https://github.com/luinardi/hypermapper.git
 cd hypermapper
