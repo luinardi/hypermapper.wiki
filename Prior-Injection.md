@@ -1,6 +1,6 @@
-HyperMapper allows users to inject their knowledge about the black-box into optimization in order to improve HyperMapper's performance. This information is encoded in HyperMapper in the form of a prior probability distributions on which parameter values the user expects to be good. During optimization, HyperMapper will combine this information with its internal model in order to decide which configurations to explore. The prior will encourage HyperMapper to explore configurations with values that the user expects to be good and to avoid configurations with values that the user expect to be bad. As optimizations progress, HyperMapper will refine the knowledge injected by the user, converging towards the optimum even if the injected prior is not accurate.
+HyperMapper allows users to inject their knowledge about the black-box into optimization in order to improve HyperMapper's performance. This information is encoded in HyperMapper in the form of prior probability distributions on which parameter values the user expects to be good. During optimization, HyperMapper will combine this information with its internal model in order to decide which configurations to explore. The prior will encourage HyperMapper to explore configurations with values that the user expects to be good and to avoid configurations with values that the user expects to be bad. As optimizations progress, HyperMapper will refine the knowledge injected by the user, converging towards the optimum even if the injected prior is not accurate.
 
-For more details on how HyperMapper leverages the prior knowledge during optimization, we refer to our Prior-guided Bayesian Optimization work:
+For more details on how HyperMapper leverages the prior knowledge during optimization, we refer to our PrBO (Prior-guided Bayesian Optimization) work:
 ```
 @article{prbo2020,
 title = {Prior-guided Bayesian Optimization},
@@ -9,6 +9,7 @@ journal = {arXiv preprint arXiv:TBD},
 year = {2020}
 } 
 ```
+PrBO's open-source code is released as part of HyperMapper. 
 
 ### Usage example
 
@@ -34,24 +35,16 @@ To use HyperMapper's prior injection, users must provide priors for each input p
 }
 ```
 
-Here, we give HyperMapper a list of probabilities with the probability of each ordinal value being good. Since the CurrinExp function has its optimum at ```X = [0, 1]```, we give these values higher probabilities. 
+Here, we give HyperMapper a list of probabilities with the probability of each ordinal value being "good". Since the CurrinExp function has its optimum at ```X = [0, 1]```, we give these values higher probabilities. 
 
 ### Prior types
 
 HyperMapper allows users to define their priors in multiple ways. Below, we present the possible prior interfaces for each parameter type.
 
-#### Real
+#### Real Parameters
 
-For real parameters, the prior can be:
-- A list with the probability density for different points in the space. Users need only provide the probability densities and HyperMapper will automatically determine the corresponding point for each probability density. HyperMapper will interpolate the values provided to approximate the underlying continuous probability distribution. For example:
-```
-"x1": {
-    "parameter_type" : "real",
-    "values" : [-5, 10],
-    "prior" : [0.03, 0.035, 0.04, 0.045, 0.05, 0.055, 0.05, 0.045, 0.04, 0.035, 0.03]
-}
-```
-- A named distribution over the parameter interval. Supported distributions are: ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  For example:
+The prior can be defined as:
+- A named distribution over the parameter interval. Supported distributions are: ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
 ```
 "x1": {
     "parameter_type" : "real",
@@ -59,7 +52,15 @@ For real parameters, the prior can be:
     "prior" : "gaussian"
 }
 ```
-- A file containing previously explored configurations. HyperMapper will use these configurations to estimate a prior distribution using a quantile of the best configurations and a Gaussian Kernel Density Estimator. In this case, the user must provide the file as an additional field in the json. The file must be in a .csv format, with the input parameters and objective values, identical to HyperMapper's output file. Optionally, the user can define the quantile to use to choose the best configurations. For example:
+- A list with the probability density for different points in the space. Users need only provide the probability densities and HyperMapper will automatically determine the corresponding point for each probability density. HyperMapper will interpolate the values provided to approximate the underlying continuous probability distribution. 
+```
+"x1": {
+    "parameter_type" : "real",
+    "values" : [-5, 10],
+    "prior" : [0.03, 0.035, 0.04, 0.045, 0.05, 0.055, 0.05, 0.045, 0.04, 0.035, 0.03]
+}
+```
+- A file containing previously explored configurations. HyperMapper will use these configurations to estimate a prior distribution using a quantile of the best configurations and a Gaussian Kernel Density Estimator. In this case, the user must provide the file as an additional field in the json. The file must be in a .csv format, with the input parameters and objective values, identical to HyperMapper's output file. Optionally, the user can define the quantile to use to choose the best configurations. 
 ```
 "prior_estimation_file": "prior_data.csv",
 "prior_estimation_quantile": 0.1,
@@ -71,10 +72,10 @@ For real parameters, the prior can be:
 ```
 
 
-#### Integer
+#### Integer Parameters
 
-For integer parameters, the prior can be:
-- An ordered list of probabilities, with the probability of each integer in the interval being good. For example:
+The prior can be defined as:
+- An ordered list of probabilities, with the probability of each integer in the interval being good. 
 ```
 "P1": {
     "parameter_type" : "integer",
@@ -82,7 +83,7 @@ For integer parameters, the prior can be:
     "prior": [0.4,0.3,0.2,0.1]
 },
 ```
-- A named distribution over the parameter interval. Supported distributions are: ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  For example:
+- A named distribution over the parameter interval. Supported distributions are: ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
 ```
 "x1": {
     "parameter_type" : "integer",
@@ -91,9 +92,9 @@ For integer parameters, the prior can be:
 }
 ```
 
-#### Ordinal/Categorical
+#### Ordinal/Categorical Parameters
 
-For ordinal and categorical parameters, the prior has to be a list of probabilities, with the probability of each ordinal/categorical value being good. For example:
+The prior is a list of probabilities, with the probability of each ordinal/categorical value being "good". 
 ```
 "x1": {
     "parameter_type" : "ordinal",
