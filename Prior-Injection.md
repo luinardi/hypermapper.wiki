@@ -34,7 +34,7 @@ To use HyperMapper's prior injection, users must provide priors for each input p
 }
 ```
 
-Here, we give HyperMapper a list of probabilities with the probability of each ordinal value being good. Since we know the CurrinExp function has its optimum at _X = [0, 1]_, we give these values higher probabilities. 
+Here, we give HyperMapper a list of probabilities with the probability of each ordinal value being good. Since the CurrinExp function has its optimum at ```X = [0, 1]```, we give these values higher probabilities. 
 
 ### Prior types
 
