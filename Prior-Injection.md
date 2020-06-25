@@ -39,12 +39,12 @@ Here, we give HyperMapper a list of probabilities with the probability of each o
 
 ### Prior types
 
-HyperMapper allows users to define their priors in multiple ways. Below, we present the possible prior interfaces for each parameter type.
+These are the prior interfaces for each parameter type.
 
 #### Real Parameters
 
 The prior can be defined as:
-- A named distribution over the parameter interval. Supported distributions are: ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
+- A named distribution over the parameter interval. Supported distributions are ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
 ```
 "x1": {
     "parameter_type" : "real",
@@ -83,7 +83,7 @@ The prior can be defined as:
     "prior": [0.4,0.3,0.2,0.1]
 },
 ```
-- A named distribution over the parameter interval. Supported distributions are: ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
+- A named distribution over the parameter interval. Supported distributions are, as in the real parameters, ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
 ```
 "x1": {
     "parameter_type" : "integer",
