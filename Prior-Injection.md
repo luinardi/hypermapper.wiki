@@ -63,7 +63,6 @@ The prior can be defined as:
 - A file containing previously explored configurations. HyperMapper will use these configurations to estimate a prior distribution using a quantile of the best configurations and a Gaussian Kernel Density Estimator. In this case, the user must provide the file as an additional field in the json. The file must be in a .csv format, with the input parameters and objective values, identical to HyperMapper's [output file](https://github.com/luinardi/hypermapper/blob/master/example_outputs/quick_start/branin_output_dse_samples.csv). Optionally, the user can define the quantile to use to choose the best configurations. 
 ```
 "prior_estimation_file": "prior_data.csv",
-"prior_estimation_quantile": 0.1,
 "x1": {
     "parameter_type" : "real",
     "values" : [-5, 10],
@@ -101,4 +100,20 @@ The prior is a list of probabilities, with the probability of each ordinal/categ
     "values" : [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1],
     "prior" : [0.3, 0.15, 0.15, 0.1, 0.075, 0.075, 0.05, 0.025, 0.025, 0.025, 0.025]
 },
+```
+
+### Prior-guided Optimization Hyperparameters
+
+There are three main hyperparameters that affect the behavior of HyperMapper's prior-guided optimization:
+- **Model weight.** Controls how much weight is given to the model over the prior in HyperMapper. Larger values mean HyperMapper will give more importance to the prior.
+```
+"model_posterior_weight": 10
+```
+-**Model "good" quantile.** Controls how HyperMapper defines "good" values and "bad" values internally. Lower values for this hyperparameter will cause HyperMapper to explore the space more broadly.
+```
+"model_posterior_weight": 0.05
+```
+-**Prior estimation quantile.** Controls the quantile of points to consider "good" when using ```estimate``` for the prior. Lower values mean less points are considered "good" and a more sharply-peaked prior.
+```
+"prior_estimation_quantile": 0.1
 ```
