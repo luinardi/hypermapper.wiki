@@ -60,7 +60,7 @@ The prior can be defined as:
     "prior" : [0.03, 0.035, 0.04, 0.045, 0.05, 0.055, 0.05, 0.045, 0.04, 0.035, 0.03]
 }
 ```
-- A file containing previously explored configurations. HyperMapper will use these configurations to estimate a prior distribution using a quantile of the best configurations and a Gaussian Kernel Density Estimator. In this case, the user must provide the file as an additional field in the json. The file must be in a .csv format, with the input parameters and objective values, identical to HyperMapper's output file. Optionally, the user can define the quantile to use to choose the best configurations. 
+- A file containing previously explored configurations. HyperMapper will use these configurations to estimate a prior distribution using a quantile of the best configurations and a Gaussian Kernel Density Estimator. In this case, the user must provide the file as an additional field in the json. The file must be in a .csv format, with the input parameters and objective values, identical to HyperMapper's [output file](https://github.com/luinardi/hypermapper/blob/master/example_outputs/quick_start/branin_output_dse_samples.csv). Optionally, the user can define the quantile to use to choose the best configurations. 
 ```
 "prior_estimation_file": "prior_data.csv",
 "prior_estimation_quantile": 0.1,
