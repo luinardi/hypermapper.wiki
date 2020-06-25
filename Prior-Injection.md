@@ -109,11 +109,11 @@ There are three main hyperparameters that affect the behavior of HyperMapper's p
 ```
 "model_posterior_weight": 10
 ```
--**Model "good" quantile.** Controls how HyperMapper defines "good" values and "bad" values internally. Lower values for this hyperparameter will cause HyperMapper to explore the space more broadly.
+- **Model "good" quantile.** Controls how HyperMapper defines "good" values and "bad" values internally. Lower values for this hyperparameter will cause HyperMapper to explore the space more broadly.
 ```
 "model_posterior_weight": 0.05
 ```
--**Prior estimation quantile.** Controls the quantile of points to consider "good" when using ```estimate``` for the prior. Lower values mean less points are considered "good" and a more sharply-peaked prior.
+- **Prior estimation quantile.** Controls the quantile of points to consider "good" when using ```estimate``` for the prior. Lower values mean less points are considered "good" and a more sharply-peaked prior.
 ```
 "prior_estimation_quantile": 0.1
 ```
