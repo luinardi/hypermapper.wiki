@@ -1,4 +1,4 @@
-In this example we show how to use HyperMapper's [prior-guided pptimization](https://github.com/luinardi/hypermapper/wiki/prior-injection) to optimize a [CurrinExp](https://www.sfu.ca/~ssurjano/curretal88exp.html) function. We look for minimizing the value of this function given two parameters x1, x2.
+In this example we show how to use HyperMapper's [prior-guided optimization](https://github.com/luinardi/hypermapper/wiki/prior-injection) to optimize a [CurrinExp](https://www.sfu.ca/~ssurjano/curretal88exp.html) function. We look for minimizing the value of this function given two parameters x1, x2.
 
 ### The Objective Function
 The CurrinExp objective function can be defined as:
