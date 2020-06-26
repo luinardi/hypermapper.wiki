@@ -18,6 +18,8 @@
 
 [[Parameter Importance]]
 
+[[Publications]]
+
 # Scripts
 
 [[Compute Pareto]]
