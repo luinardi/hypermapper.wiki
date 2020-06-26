@@ -14,7 +14,7 @@
 
 [[Optimization Methods]]
 
-[[HyperMapper Json Parameters File]]
+[[Json Parameters File]]
 
 [[Parameter Importance]]
 
