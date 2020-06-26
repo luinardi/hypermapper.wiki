@@ -44,7 +44,7 @@ Prior-guided Optimization is a bayesian optimization method that allows users to
 Local search is a lightweight optimization method, recommended when the black-box function is cheap to evaluate. HyperMapper implements a best-improvement multi-start local search algorithm. The algorithm randomly samples 20,000  points and starts best-improvement local searches on the best 20 points found. If the user provides a prior for the input space, half of the 20,000 random samples will be sampled from the prior. The initial number of random samples, the number of local searches started, and the number of maximum black-box function evaluations performed can be controlled in the json file:
 
 * **local_search_starting_points**: [integer][10].   
-Number of starting points for the multi-start local search. Used by the "local_search" and "random_scalarizations" optimizers.
+Number of starting points for the multi-start local search.
   Example: 
   ```bash
   "local_search_starting_points": 10
