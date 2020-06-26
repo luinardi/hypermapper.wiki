@@ -20,8 +20,6 @@
 
 [[Parameter Importance]]
 
-[[Resume Optimization]]
-
 [[Publications]]
 
 # Scripts
@@ -37,10 +35,6 @@
 # Examples
 
 [Branin](https://github.com/luinardi/hypermapper/wiki/Quick-Start-Guide)
-
-### Prior Injection
-
-[[CurrinExp Prior]]
 
 ### Parameter Types
 
