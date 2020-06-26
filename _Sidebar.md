@@ -36,6 +36,10 @@
 
 [Branin](https://github.com/luinardi/hypermapper/wiki/Quick-Start-Guide)
 
+### Prior Injection
+
+[[Currinexp Prior]]
+
 ### Parameter Types
 
 [[Branin4]]
