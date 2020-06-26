@@ -11,6 +11,7 @@ In HyperMapper's json schema, the DoE methods are called:
 * ```standard latin hypercube```
 * ```k latin hypercube```
 * ```grid_search```
+
 The ```number_of_samples``` field can be any positive integer. For more details, see the [Json Parameters](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File) page.
 
 ## Grid Search DoE
