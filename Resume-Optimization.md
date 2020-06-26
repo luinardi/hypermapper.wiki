@@ -20,9 +20,7 @@ It is possible to resume a previous optimization run in HyperMapper. This is use
 }
 </pre>
 
-Users can provide the complete filepath to the resume_data_file (e.g. ```/home/user/branin_resume_samples.csv```) or the path from HyperMapper's home directory. To allow resuming optimization runs that ended prematurely, HyperMapper generates this output file incrementally, saving the result of each optimization iteration  as soon as the iteration is finished.
-
-When resuming a previous optimization run, HyperMapper will notify the user and inform how many samples it read from the resume_data_file:
+Users can provide the complete filepath to the resume_data_file (e.g. ```/home/user/branin_resume_samples.csv```) or the path from HyperMapper's home directory. When resuming a previous optimization run, HyperMapper will notify the user and inform how many samples it read from the resume_data_file:
 
 ```bash
 Resumed optimization, number of samples = 16 ......
