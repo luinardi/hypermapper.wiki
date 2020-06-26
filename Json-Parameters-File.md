@@ -39,13 +39,15 @@ The input search space file defining the search parameters.
       The parameter type. HyperMapper provides four types of parameters: real, integer, ordinal and categorical.
       * **values**: [array][integer|float|string][].   
       * **parameter_default**: [integer|float|string][].   
+      * **prior**: [array|string][].  
 Example: 
   ```bash
   "input_parameters" : {
         "x1": {
             "parameter_type" : "real",
             "values" : [-5, 10],
-            "parameter_default" : 0
+            "parameter_default" : 0,
+            "prior": "gaussian"
         }
   ```
 
@@ -109,9 +111,12 @@ A number greater than 10k. Max number of predictions that the HyperMapper intern
   ```
 
 * **models**: 
-HyperMapper is meant to use multiple models: Random Forest, Gaussian Processes, Parzen Estimators, etc. For the moment only Random Forest is available. 
-  * **model**: [randomForest][random_forest] 
-    * **number_of_trees**: [integer][1][1000][]. Not yet implemented. 
+HyperMapper supports Random Forest and Gaussian Process models. 
+  * **model**: [string]["random_forest", "gaussian_process"]["random_forest"] 
+    * **number_of_trees**: [integer][1][1000][10]. Number of trees in the Random Forest model.
+    * **max_features**: [float][0][1][0.5]. Percentage of the features to be used when fitting the Random Forest model.
+    * **number_of_trees**: [bolean][false]. Whether to use bagging when fitting the Random Forest model.
+    * **min_samples_split**: [integer][2][][5]. Minimum number of samples required to split a node when fitting the Random Forest model.
   ```bash
   "models": {
           "model": "random_forest",
@@ -213,7 +218,7 @@ Name of timestamp variable, this is a float that represents seconds from the Lin
   "timestamp": "Timestamp",
   ```
 * **evaluations_per_optimization_iteration**: [integer][1][][1].   
-Defines the cap to how many runs are done in one optimization iteration.    
+Defines the cap to how many runs are done in one optimization iteration. For now, HyperMapper supports only one run per optimization iteration.
   Example: 
   ```bash
   "evaluations_per_optimization_iteration": 1
@@ -258,21 +263,21 @@ Type of warmup sampling.
       "number_of_samples": 1000
     }
   ```
-* **acquisition_function**: ["UCB", "TS", "EI"]["EI"].   
-The acquisition function that HyperMapper will use during optimization.
+* **acquisition_function**: ["UCB"|"TS"|"EI"]["EI"].   
+The acquisition function that HyperMapper will use during optimization. Only applicable with the "random_scalarizations" optimization method.
   Example: 
   ```bash
   "acquisition_function": "EI"
   ```
 
-* **scalarization_method**: ["linear", "tchebyshev", "modified_tchebyshev"]["tchebyshev"].   
+* **scalarization_method**: ["linear"|"tchebyshev"|"modified_tchebyshev"]["tchebyshev"].   
 The scalarizing function that HyperMapper will use during optimization. Linear and modified_tchebyshev are implemented as presented in https://arxiv.org/pdf/1805.12168.pdf, while tchebyshev is implemented as presented in https://www.cs.bham.ac.uk/~jdk/parego/ParEGO-TR3.pdf.
   Example: 
   ```bash
   "scalarization_method": "tchebyshev"
   ```
 
-* **weight_sampling**: ["flat", "bounding_box"]["flat"].   
+* **weight_sampling**: ["flat"|"bounding_box"]["flat"].   
 How to sample the weights used in the random scalarizations approach. Flat means weights are sampled from a uniform distribution. Bounding box means weights will be sampled so that HyperMapper prioritizes objective values within the limits specified in 'bounding_box_limits'.
   Example: 
   ```bash
@@ -286,7 +291,7 @@ An array of integer with the limits of the bounding boxes, either two elements o
   "bounding_box_limits": [0, 1]
   ```
 
-* **optimization_method**: ["random_scalarizations", "local_search"]["random_scalarizations"].   
+* **optimization_method**: ["random_scalarizations"|"prior_guided_optimization"|"local_search"]["random_scalarizations"].   
 Which method HyperMapper should use for optimization. Which method HyperMapper should use for optimization. All methods support multi-objective optimization.
   Example: 
   ```bash
@@ -294,7 +299,7 @@ Which method HyperMapper should use for optimization. Which method HyperMapper s
   ```
 
 * **local_search_starting_points**: [integer][10].   
-Number of starting points for the multi-start local search. Used by the "local_search" and "random_scalarizations" optimizers.
+Number of starting points for the multi-start local search. 
   Example: 
   ```bash
   "local_search_starting_points": 10
@@ -302,7 +307,7 @@ Number of starting points for the multi-start local search. Used by the "local_s
 
 
 * **local_search_random_points**: [integer][10000].   
-Number of random points sampled for the multi-start local search. Used by the "local_search" and "random_scalarizations" optimizers.
+Number of random points sampled for the multi-start local search. Used by the "local_search" and "random_scalarizations" optimizers. HyperMapper will sample this number of points twice, once uniformly and once from the prior, if provided. If no prior is provided, HyperMapper will random sample uniformly twice.
   Example: 
   ```bash
   "local_search_starting_points": 10000
@@ -320,4 +325,104 @@ weights to use in the scalarization of the optimization objectives. Must match t
   Example: 
   ```bash
   "local_search_evaluation_limit": [1]
+  ```
+
+* **print_parameter_importance**: [boolean][false].
+Whether to [print parameter importances](https://github.com/luinardi/hypermapper/wiki/Parameter-Importance) after each optimization iteration. Can only be used with the random_forest model.
+  Example: 
+  ```bash
+  "print_parameter_importance": true
+  ```
+
+* **normalize_inputs**: [boolean][false].
+Whether to normalize inputs before fitting the random forest or gaussian process model.
+  Example: 
+  ```bash
+  "normalize_inputs": false
+  ```
+
+* **epsilon_greedy_threshold**: [float][0][1][0.1].
+Hyperparameter for the epsilon greedy component of HyperMapper. If greater than 0, HyperMapper will randomly sample a configuration to evaluate instead of doing Bayesian Optimization with probability equal to the value of the hyperparameter.
+  Example: 
+  ```bash
+  "epsilon_greedy_threshold": 0.1
+  ```
+
+* **model_posterior_weight**: [integer][10].
+Weight given to the model versus the prior in HyperMapper's posterior computation. Only applicable to prior_guided_optimization.
+  Example: 
+  ```bash
+  "model_posterior_weight": 10
+  ```
+
+
+* **model_good_quantile**: [float][0.05].
+Defines the quantile of points HyperMapper's model will consider 'good'. Only applicable to prior_guided_optimization.
+  Example: 
+  ```bash
+  "model_good_quantile": 0.05
+  ```
+
+* **prior_estimation_file**: [string][samples.csv].
+A csv file containing a set of points to be used to estimate a prior using kernel density estimation.
+  Example: 
+  ```bash
+  "prior_estimation_file": "branin_output_samples.csv"
+  ```
+
+* **prior_estimation_quantile**: [float][0.1].
+Defines the quantile of points HyperMapper's model will consider 'good' when estimating a KDE prior. 
+  Example: 
+  ```bash
+  "prior_estimation_quantile": 0.1
+  ```
+
+* **estimate_multivariate_priors**: [boolean][false].
+Whether to estimate a multivariate KDE prior for all input parameters. If true, the individual priors from each parameter will be ignored. Requires the 'prior_estimation_file' field and can only be used with real parameters.
+  Example: 
+  ```bash
+  "estimate_multivariate_priors": true
+  ```
+
+* **resume_optimization**: [boolean][true].
+Whether to resume optimization from a previous state instead of starting a new optimization. Requires the resume_optimization_data field.
+  Example: 
+  ```bash
+  "resume_optimization": true
+  ```
+
+* **resume_optimization_data**: [string]["output_samples.csv"].
+File with csv data of a previous optimization run to use to resume optimization.
+  Example: 
+  ```bash
+  "resume_optimization_data": "branin_output_samples.csv"
+  ```
+
+* **bandwidth_parameter**: [integer][0].
+Parameter used in the bandwidth selection. We use [Scott's rule](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.gaussian_kde.html), but replace the hardcoded 4 by this parameter.
+  Example: 
+  ```bash
+  "bandwidth_parameter": 0
+  ```
+
+
+* **bandwidth_n_factor**: [integer][100].
+Parameter used in the bandwidth selection. We use [Scott's rule](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.gaussian_kde.html), but multiply n by this factor.
+  Example: 
+  ```bash
+  "bandwidth_n_factor": 100
+  ```
+
+* **custom_gaussian_prior_means**: [array][float][0].
+Means for the custom gaussian prior. Array must have size 1 or match the number of input parameters. If only one element is passed, the same mean will be used for all points. Can only be used with real parameters.
+  Example: 
+  ```bash
+  "custom_gaussian_prior_means": [3.1415]
+  ```
+
+* **custom_gaussian_prior_stds**: [array][float][0].
+standard deviations for the custom gaussian prior. Array must have size 1 or match the number of input parameters. If only one element is passed, the same std will be used for all points. If -1, the std will be half of the input parameter's range. Can only be used with real parameters.
+  Example: 
+  ```bash
+  "custom_gaussian_prior_stds": [1]
   ```
