@@ -43,7 +43,7 @@ Note that we add two new fields to the json:
 * We tell HyperMapper to use the prior-guided optimization method with ```"optimization_method": "prior_guided_optimization"```
 * We tell HyperMapper the priors for the input parameters with ```"prior": "decay"``` and ```"prior": "exponential"```.
 
-You can find this json in [currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp_scenario.json). See [here](https://github.com/luinardi/hypermapper/wiki/prior-injection) for more information on how to use prior-guided optimization and the supported prior types.
+You can find this json in [prior_currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp_scenario.json). See [here](https://github.com/luinardi/hypermapper/wiki/prior-injection) for more information on how to use prior-guided optimization and the supported prior types.
 
 ### Run HyperMapper
 
@@ -55,5 +55,5 @@ python3 example_scenarios/synthetic/currinexp/currinexp.py
 
 An example of stdout output can be found [here](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/prior_currinexp/output_prior_currinexp.txt).
 
-The result of this script is a csv file called [currinexp_output_dse_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/currinexp/prior_currinexp_output_dse_samples.csv).
+The result of this script is a csv file called [prior_currinexp_output_dse_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/prior_currinexp/prior_currinexp_output_dse_samples.csv).
 
