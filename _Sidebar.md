@@ -20,6 +20,7 @@
 
 [[Parameter Importance]]
 
+[[Resume Optimization]]
 
 [[Publications]]
 
