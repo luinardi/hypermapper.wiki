@@ -7,7 +7,6 @@ factor1 = 1 - math.exp(-1/(2*x2))
 factor2 = 2300*x1*x1*x1 + 1900*x1*x1 + 2092*x1 + 60
 factor3 = 100*x1*x1*x1 + 500*x1*x1 + 4*x1 + 20
 y_value = factor1*factor2/factor3
-y_energy = x1 + x2
 ```
 
 An example of this code can be found in [currinexp.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/currinexp/currinexp.py), together with the communication interface between CurrinExp and HyperMapper.
@@ -18,7 +17,7 @@ The json configuration file for this example is:
 ```bash
 {
     "application_name": "currinexp",
-    "optimization_objectives": ["Value", "Energy"],
+    "optimization_objectives": ["Value"],
     "optimization_iterations": 50,
     "input_parameters" : {
         "x1": {
