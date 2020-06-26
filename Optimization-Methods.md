@@ -7,10 +7,13 @@ HyperMapper currently supports three different optimization methods: **Bayesian 
 To use prior-guided optimization or local search instead, add to the json scenario file:
   ```bash
   "optimization_method": "prior_guided_optimization"
+  ```
+or
+  ```bash
   "optimization_method": "local_search"
   ```
 
-The interface for both optimization methods is identical, simply change the ```optimization_method``` field to change the optimization method used by HyperMapper. However, each method has additional optional hyperparameters that can be tuned using the json scenario file. The key hyperparameters of each optimization method are outlined below, a full description of all hyperparameters can be found [here](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File).
+The interface for all optimization methods is identical, simply change the ```optimization_method``` field to change the optimization method used by HyperMapper. However, each method has additional optional hyperparameters that can be tuned using the json scenario file. The key hyperparameters of each optimization method are outlined below, a full description of all hyperparameters can be found [here](https://github.com/luinardi/hypermapper/wiki/HyperMapper-Json-Parameters-File).
 
 ## Bayesian Optimization with Random Scalarizations
 
@@ -31,6 +34,10 @@ The scalarization method used for scalarizing objectives in a multi-objective se
   ```
 
 It is also possible to tell HyperMapper to focus its search on a specific portion of the Pareto front when in a multi-objective setting. See [this example](https://github.com/luinardi/hypermapper/wiki/Bounding-the-Multi%E2%80%90objective-Branin-Function) for details. Note that this feature is still under development.
+
+## Prior-guided Optimization
+
+Prior-guided Optimization is a bayesian optimization method that allows users to inject their knowledge into the optimization process in the form of priors about which parts of the input space will yield the best performance. For more information on this approach, we refer to the wiki page on [prior injection](https://github.com/luinardi/hypermapper/wiki/Prior-Injection).
 
 ## Local Search
 
