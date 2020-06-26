@@ -13,7 +13,7 @@ y_energy = x1 + x2
 An example of this code can be found in [prior_currinexp.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp.py).
 
 ### The JSON Configuration File
-In this example, we will inject priors into HyperMapper's optimization. Since the CurrinExp function has its optimum at ```X = [0, 1]```, we use decay and exponential priors for the input parameters. The json configuration file for this example is:
+In this example, we inject priors into optimization. Since the CurrinExp function has its optimum at ```X = [0, 1]```, we use decay and exponential priors for the input parameters. The json configuration file for this example is:
 
 ```bash
 {
