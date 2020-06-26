@@ -16,6 +16,8 @@
 
 [[Json Parameters File]]
 
+[[Prior Injection]]
+
 [[Parameter Importance]]
 
 [[Publications]]
