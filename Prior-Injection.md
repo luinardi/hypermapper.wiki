@@ -44,7 +44,7 @@ These are the prior interfaces for each parameter type.
 #### Real Parameters
 
 The prior can be defined as:
-- A named distribution over the parameter interval. Supported distributions are ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
+- A named distribution over the parameter interval. Supported distributions are ```gaussian```, ```decay```, ```exponential```, and ```uniform```. All four distributions are truncated, implemented with a Beta distribution.
 ```
 "x1": {
     "parameter_type" : "real",
@@ -91,7 +91,7 @@ The prior can be defined as:
     "prior": [0.4,0.3,0.2,0.1]
 },
 ```
-- A named distribution over the parameter interval. Supported distributions are, as in the real parameters, ```gaussian```, ```decay```, ```exponential```, and ```uniform```.  
+- A named distribution over the parameter interval. Supported distributions are, as in the real parameters, ```gaussian```, ```decay```, ```exponential```, and ```uniform```. All four distributions are truncated, implemented with a Beta distribution.
 ```
 "x1": {
     "parameter_type" : "integer",
