@@ -1,7 +1,7 @@
 HyperMapper allows users to inject their knowledge into the optimization process. This is done via a prior distribution that informs where in the input space the user expects to find "good" function values. During optimization, HyperMapper combines these priors with its probabilistic model to yield a posterior on "good" function values. The prior helps guide optimization towards "good" regions of the space and away from "bad" regions, speeding up convergence. Even if the prior is wrong, HyperMapper is robust and will still find "good" performing configurations.
 
 For more details on how HyperMapper leverages the prior knowledge during optimization, we refer to our PrBO (Prior-guided Bayesian Optimization) work:
-```
+```latex
 @article{prbo2020,
 title   = {Prior-guided Bayesian Optimization},
 author  = {Artur Souza and Luigi Nardi and Leonardo B. Oliveira and Kunle Olukotun and Marius Lindauer and Frank Hutter},
