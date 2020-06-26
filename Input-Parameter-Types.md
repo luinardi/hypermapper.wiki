@@ -12,7 +12,7 @@ HyperMapper supports four different parameter types in its search space: **Real*
     }
 }
 ```
-Note that the parameters can be of different types and must have unique labels. An explanation and examples on how to define each parameter type are presented below.
+Note that the parameters can be of different types and must have unique labels. An explanation and examples on how to define each parameter type are presented below. Optionally, users can also [define priors for each parameter](https://github.com/luinardi/hypermapper/wiki/Prior-Injection) informing where in the input space they expect to find "good" function values.
 
 ## Real Parameters
 
