@@ -69,7 +69,16 @@ The prior can be defined as:
     "prior" : "estimate"
 }
 ```
-
+- A custom Gaussian distribution, with chosen mean and standard deviation. Users must also provide the means for the gaussian of each parameter. Optionally, users can also provide the standard deviation. If the standard deviations are not provided, HyperMapper will set the deviation to half of the parameters range for each parameter.
+```
+"custom_gaussian_prior_means": [3.1415]
+"custom_gaussian_prior_stds": [1]
+"x1": {
+    "parameter_type" : "real",
+    "values" : [-5, 10],
+    "prior" : "custom_gaussian"
+}
+```
 
 #### Integer Parameters
 
