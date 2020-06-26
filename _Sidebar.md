@@ -38,7 +38,7 @@
 
 ### Prior Injection
 
-[[Currinexp Prior]]
+[[CurrinExp Prior]]
 
 ### Parameter Types
 
