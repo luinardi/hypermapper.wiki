@@ -51,7 +51,7 @@ Number of starting points for the multi-start local search. Used by the "local_s
   ```
 
 * **local_search_random_points**: [integer][10000].   
-Number of random points sampled for the multi-start local search.
+Number of random points sampled for the multi-start local search. HyperMapper will randomly sample double the number of points specified. Half of the points will be sampled from the prior, if provided.
   Example: 
   ```bash
   "local_search_starting_points": 5000
