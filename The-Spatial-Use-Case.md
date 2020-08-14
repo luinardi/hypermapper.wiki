@@ -5,7 +5,7 @@ This page explains how to run HyperMapper with the Spatial language (https://git
 We provide a quick installation setup for HyperMapper here.  We recommend you use the `dse` branch of [spatial-quickstart](https://github.com/stanford-ppl/spatial-quickstart).
 
 First, install the following Spatial dependencies:
-* [Scala SBT](http://www.scala-sbt.org/) - `sudo apt-get install sbt # see www.scala-sbt.org/download.html or www.scala-sbt.org/release/docs/Setup.html if sbt isn't found`
+* [Scala SBT](http://www.scala-sbt.org/) - `sudo apt-get install sbt # see www.scala-sbt.org/download.html if sbt isn't found`
 * [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - `sudo apt-get install openjdk-8-jdk`
 * [Integer Set Library](http://isl.gforge.inria.fr/) - `sudo apt-get install libisl-dev`
 * Python 3 - Make sure `python` points to python3 and not python2
