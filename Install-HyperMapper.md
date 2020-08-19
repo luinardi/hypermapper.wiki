@@ -52,7 +52,6 @@ pip install ply
 pip install jsonschema 
 pip install pandas 
 pip install sklearn 
-pip install ply
 pip install gpy
 ```
 
