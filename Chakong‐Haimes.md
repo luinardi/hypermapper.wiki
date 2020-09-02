@@ -51,7 +51,7 @@ The following is what needs to be specified as a json syntax to run Chakong-Haim
     }
 }
 ```
-Note that we include a "feasible_output" field. This field enables a probabilistic model that will predict which samples of the space are feasible. This helps guide the search towards feasible parts of the search space.
+Note that we include a "feasible_output" field. This field enables a probabilistic model that will predict which samples of the space are feasible. This helps guide the search towards feasible parts of the search space. This feasibility model is used only during the optimization iterations, it does not affect the design of experiment samples.
 
 You can find this json in [chakong_haimes_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/chakong_haimes/chakong_haimes_scenariojson). 
 
