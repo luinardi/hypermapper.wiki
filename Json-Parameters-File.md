@@ -184,7 +184,7 @@ This the feasible/non-feasible output flag, which is the validity or feasibility
     "true_value": False
     ```
   * **enable_feasible_predictor**: [][true].    
-  Enables a classifier (the predictor) that will predict which samples of the space are feasible (i.e. valid) samples. This, in turn, helps to focus the search on areas that are feasible optimizing the number of samples that are actually run. This field has a negative impact on the speed of HyperMapper but a positive impact on the final Pareto result.   
+  Enables a classifier (the predictor) that will predict which samples of the space are feasible (i.e. valid) samples. This, in turn, helps to focus the search on areas that are feasible optimizing the number of samples that are actually run. This field has a negative impact on the speed of HyperMapper but a positive impact on the final result. The feasibility model is used only during optimization, it does not affect the design of experiment phase.   
   Example: 
     ```bash
     "enable_feasible_predictor": true
