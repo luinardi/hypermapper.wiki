@@ -66,8 +66,6 @@
 
 ### Client-Server Mode
 
-[[Client‐Server Branin]]
-
 [[Client‐Server Chakong‐Haimes]]
 
 # Use Cases 
