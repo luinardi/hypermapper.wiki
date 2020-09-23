@@ -15,7 +15,7 @@ def chakong_haimes(x1, x2):
   return g1, g2, valid
 ```
 
-Note that we compute both values of the function and a feasibility indicator for x1 and x2. These three values must be returned to HyperMapper. An example of this code can be found in [client-server_chakong_haimes.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes.py). 
+Note that we compute both values of the function and a feasibility indicator for x1 and x2. These three values must be returned to HyperMapper. An example of this code can be found in [client-server_chakong_haimes.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/clients/python/client-server_chakong_haimes.py). 
 
 ### The JSON Configuration File
 
@@ -48,10 +48,10 @@ The following is what needs to be specified as a json syntax to run Chakong-Haim
     }
 }
 ```
-Recall that we add the ```hypermapper_mode``` field to tell HyperMapper to run on client-server mode. You can find this json in [multiobjective_branin4_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes_scenario.json). 
+Recall that we add the ```hypermapper_mode``` field to tell HyperMapper to run on client-server mode. You can find this json in [client-server_chakong_haimes_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/clients/python/client-server_chakong_haimes_scenario.json). 
 
 ### The Communication Protocol 
-The missing part is now the communication interface between the Chakong-Haimes function and HyperMapper. This is implemented in [client-server_chakong_haimes.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes.py). Briefly the protocol does the following: 
+The missing part is now the communication interface between the Chakong-Haimes function and HyperMapper. This is implemented in [client-server_chakong_haimes.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/clients/python/client-server_chakong_haimes.py). Briefly the protocol does the following: 
 
 ```bash
 **HyperMapper**
@@ -79,10 +79,10 @@ Note that the black-box function must return the value of all of the optimizatio
 
 ### Run HyperMapper
 
-Remember to run [client-server_chakong_haimes.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes.py) from the $HYPERMAPPER_HOME directory. In order to run this example, we use:
+Remember to run [client-server_chakong_haimes.py](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/clients/python/client-server_chakong_haimes.py) from the $HYPERMAPPER_HOME directory. In order to run this example, we use:
 ```bash
 cd $HYPERMAPPER_HOME
-python3 example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes.py
+python3 example_scenarios/clients/python/client-server_chakong_haimes.py
 ```
 
 An example of stdout output can be found [here](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/client-server_chakong_haimes/output_client-server_chakong_haimes.txt).
@@ -93,7 +93,7 @@ The result of this script is a csv file called [client-server_chakong_haimes_out
 After running HyperMapper, we can compute the Pareto front of the DSE using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
 
 ```bash
-python3 scripts/compute_pareto.py example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes_scenario.json
+python3 scripts/compute_pareto.py example_scenarios/clients/python/client-server_chakong_haimes_scenario.json
 ```
 The result of this script is a csv file called [client-server_chakong_haimes_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/client-server_chakong_haimes/client-server_chakong_haimes_output_pareto.csv). Note that the pareto front contains only feasible points.
 
@@ -101,6 +101,6 @@ The result of this script is a csv file called [client-server_chakong_haimes_out
 We can also visualize the Pareto front using the [plot_dse.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_dse.py) script:
 
 ```bash
-python3 scripts/plot_dse.py example_scenarios/synthetic/client-server_chakong_haimes/client-server_chakong_haimes_scenario.json
+python3 scripts/plot_dse.py example_scenarios/clients/python/client-server_chakong_haimes_scenario.json
 ```
 The result of this script is a pdf image [client-server_chakong_haimes_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/client-server_chakong_haimes/client-server_chakong_haimes_output_pareto.pdf).
