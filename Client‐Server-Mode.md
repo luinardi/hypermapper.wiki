@@ -47,6 +47,14 @@ x1,x2,f1_value,f2_value,Valid
 ```
 After all iterations are done, HyperMapper will save all explored points to a csv file and end its execution. The client can then compute the optima (or the Pareto for multi-objective problems).
 
+### Client examples
+
+We provide several implementation examples of the client communication interface within HyperMapper:
+
+* [Python client example](https://github.com/luinardi/hypermapper/tree/master/example_scenarios/clients/python)
+* [C++ client example](https://github.com/luinardi/hypermapper/tree/master/example_scenarios/clients/cpp_client)
+* [Scala client example](https://github.com/luinardi/hypermapper/tree/master/example_scenarios/clients/scala)
+
 ### Other modes
 * [Exhaustive](https://github.com/luinardi/hypermapper/wiki/Exhaustive-Mode);
 
