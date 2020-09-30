@@ -53,6 +53,7 @@ pip install jsonschema
 pip install pandas 
 pip install sklearn 
 pip install gpy
+pip install pydoe
 ```
 
 ### Install HyperMapper: 
