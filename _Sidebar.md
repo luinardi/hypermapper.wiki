@@ -30,6 +30,8 @@
 
 # Plots
 
+[[Plot Regret]]
+
 [[Plot Pareto]]
 
 [[Plot HVI]]
