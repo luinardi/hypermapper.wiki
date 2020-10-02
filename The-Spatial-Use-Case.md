@@ -18,7 +18,6 @@ git clone https://github.com/stanford-ppl/spatial-quickstart
 cd spatial-quickstart/
 export SPATIAL_HOME=`pwd`
 mkdir dse_hm
-# Make sure you are on dse branch before getting the submodules
 git submodule update --init
 ```
 
