@@ -12,7 +12,7 @@ First, install the following Spatial dependencies:
 * [Integer Set Library](http://isl.gforge.inria.fr/) - `sudo apt-get install libisl-dev`
 * Python 3 - Make sure `python` points to python3 and not python2
 
-Then, install Spatial and checkout the dse branch: 
+Then, install Spatial: 
 ```bash
 git clone https://github.com/stanford-ppl/spatial-quickstart
 cd spatial-quickstart/
