@@ -4,7 +4,7 @@ For a general introduction on how to use Spatial and HyperMapper see the [Design
 
 ### Setup Spatial
 
-We provide a quick installation setup for HyperMapper here.  We recommend you use the `dse` branch of [spatial-quickstart](https://github.com/stanford-ppl/spatial-quickstart).
+We provide a quick installation setup for HyperMapper here.  We recommend you use [spatial-quickstart](https://github.com/stanford-ppl/spatial-quickstart), but full [spatial](https://github.com/stanford-ppl/spatial) works too.
 
 First, install the following Spatial dependencies:
 * [Scala SBT](http://www.scala-sbt.org/) - `sudo apt-get install sbt # see www.scala-sbt.org/release/docs/Setup.html if sbt isn't found`
