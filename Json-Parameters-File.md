@@ -291,11 +291,11 @@ An array of integer with the limits of the bounding boxes, either two elements o
   "bounding_box_limits": [0, 1]
   ```
 
-* **optimization_method**: ["random_scalarizations"|"prior_guided_optimization"|"local_search"]["random_scalarizations"].   
+* **optimization_method**: ["bayesian_optimization"|"random_scalarizations"|"prior_guided_optimization"|"local_search"]["random_scalarizations"].   
 Which method HyperMapper should use for optimization. Which method HyperMapper should use for optimization. All methods support multi-objective optimization.
   Example: 
   ```bash
-  "optimization_method": "random_scalarizations"
+  "optimization_method": "bayesian_optimization"
   ```
 
 * **local_search_starting_points**: [integer][10].   
