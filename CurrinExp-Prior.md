@@ -37,7 +37,7 @@ In this example, we inject priors into optimization. Since the CurrinExp functio
 }
 ```
 
-Note that the only addition to the json are the priors for the input parameters, defined with ```"prior": "decay"``` and ```"prior": "exponential"```. You can find this json in [prior_currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp_scenario.json). See [here](https://github.com/luinardi/hypermapper/wiki/prior-injection) for more information on how to use prior-guided optimization and the supported prior types.
+Note that the only addition to the json are the priors for the input parameters, defined with ```"prior": "decay"``` and ```"prior": "exponential"```. You can find this json in [prior_currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp_scenario.json). See [here](https://github.com/luinardi/hypermapper/wiki/prior-injection) for more information on prior injection and the supported prior types.
 
 ### Run HyperMapper
 
