@@ -13,13 +13,12 @@ PrBO's open-source code is released as part of HyperMapper.
 
 ### Usage example
 
-To use HyperMapper's prior injection, users must provide priors for each input parameter and activate the "Prior-guided Optimization" optimization method in the json. For example, we can define priors for the [CurrinExp](https://www.sfu.ca/~ssurjano/curretal88exp.html) function with:
+To use HyperMapper's prior injection, users must provide priors for each input parameter in the json. HyperMapper automatically leverages prior information if priors are provided. For example, we can define priors for the [CurrinExp](https://www.sfu.ca/~ssurjano/curretal88exp.html) function with:
 <pre>
 {
     "application_name": "currinexp",
     "optimization_objectives": ["Value"],
     "optimization_iterations": 20,
-    <b>"optimization_method": "prior_guided_optimization",</b>
     "input_parameters" : {
         "x1": {
             "parameter_type" : "ordinal",
