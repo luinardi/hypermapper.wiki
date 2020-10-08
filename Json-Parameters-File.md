@@ -426,3 +426,45 @@ standard deviations for the custom gaussian prior. Array must have size 1 or mat
   ```bash
   "custom_gaussian_prior_stds": [1]
   ```
+
+* **evolution_population_size**: [integer][50].
+Number of points the Evolutionary Algorithm keeps track of. Only used with ```evolutionary_optimization```.
+  Example: 
+  ```bash
+  "evolution_population_size": 100
+  ```
+
+* **evolution_generations**: [integer][150].
+Number of iterations through the evolutionary loop. Only used with ```evolutionary_optimization```.
+  Example: 
+  ```bash
+  "evolution_generations": 200
+  ```
+
+* **mutation_rate**: [integer][1].
+Number of parameters to mutate in each generation. Only used with ```evolutionary_optimization```.
+  Example: 
+  ```bash
+  "mutation_rate": 2
+  ```
+
+* **evolution_crossover**: [boolean][false].
+Whether to use crossover. Only used with ```evolutionary_optimization```.
+  Example: 
+  ```bash
+  "evolution_crossover": true
+  ```
+
+* **regularize_evolution**: [boolean][false].
+Whether to regularize (remove the oldest) the evolution. Only used with ```evolutionary_optimization```.
+  Example: 
+  ```bash
+  "regularize_evolution": true
+  ```
+
+* **batch_size**: [integer][2].
+Number of samples to pick for tournament selection. If using crossover, must be at least three. Only used with ```evolutionary_optimization```.
+  Example: 
+  ```bash
+  "batch_size": 3
+  ```
