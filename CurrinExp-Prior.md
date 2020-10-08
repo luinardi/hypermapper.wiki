@@ -1,4 +1,4 @@
-In this example, we show how to use HyperMapper's [prior-guided optimization](https://github.com/luinardi/hypermapper/wiki/prior-injection) to optimize a [CurrinExp](https://www.sfu.ca/~ssurjano/curretal88exp.html) function. We look for minimizing the value of this function given two parameters x1, x2.
+In this example, we show how to use HyperMapper's [prior injection](https://github.com/luinardi/hypermapper/wiki/prior-injection) in the optimization of the [CurrinExp](https://www.sfu.ca/~ssurjano/curretal88exp.html) function. We look for minimizing the value of this function given two parameters x1, x2.
 
 ### The Objective Function
 The CurrinExp objective function can be defined as:
@@ -18,7 +18,6 @@ In this example, we inject priors into optimization. Since the CurrinExp functio
 {
     "application_name": "currinexp",
     "optimization_objectives": ["Value"],
-    "optimization_method": "prior_guided_optimization",
     "optimization_iterations": 20,
     "design_of_experiment":{
         "number_of_samples": 3
@@ -38,11 +37,7 @@ In this example, we inject priors into optimization. Since the CurrinExp functio
 }
 ```
 
-Note that we add two new fields to the json:
-* We tell HyperMapper to use the prior-guided optimization method with ```"optimization_method": "prior_guided_optimization"```
-* We tell HyperMapper the priors for the input parameters with ```"prior": "decay"``` and ```"prior": "exponential"```.
-
-You can find this json in [prior_currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp_scenario.json). See [here](https://github.com/luinardi/hypermapper/wiki/prior-injection) for more information on how to use prior-guided optimization and the supported prior types.
+Note that the only addition to the json are the priors for the input parameters, defined with ```"prior": "decay"``` and ```"prior": "exponential"```. You can find this json in [prior_currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/prior_currinexp/prior_currinexp_scenario.json). See [here](https://github.com/luinardi/hypermapper/wiki/prior-injection) for more information on how to use prior-guided optimization and the supported prior types.
 
 ### Run HyperMapper
 
