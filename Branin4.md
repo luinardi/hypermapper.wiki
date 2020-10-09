@@ -65,7 +65,7 @@ The following is what needs to be specified as a json syntax to run Branin4:
     }
 }
 ```
-Note that "input_parameters" specifies the four parameters that define our serch space. To showcase different parameter types, we use both "real" (x1, x2) and "integer" (x3, x4) parameters, which are real/integer values in the interval defined by the "values" field.
+Note that "input_parameters" specifies the four parameters that define our serch space. To showcase different parameter types, we use both "real" (x1, x2) and "integer" (x3, x4) parameters, which are real/integer values in the interval defined by the "values" field. You can find all parameter types supported by HyperMapper [here](https://github.com/luinardi/hypermapper/wiki/Input-Parameter-Types).
 
 You can find this json in [branin4_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/branin4/branin4.json).
 
