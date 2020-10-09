@@ -79,6 +79,6 @@
 
 # Other
 
-[[Exhaustive Mode]]
-
 [[Client‐Server Mode]]
+
+[[Exhaustive Mode]]
