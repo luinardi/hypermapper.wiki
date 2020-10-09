@@ -33,6 +33,7 @@ The json configuration file for this example is:
     }
 }
 ```
+You can find all parameter types supported by HyperMapper [here](https://github.com/luinardi/hypermapper/wiki/Input-Parameter-Types). 
 
 You can find this json in [currinexp_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/currinexp/currinexp_scenario.json). 
 
