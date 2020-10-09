@@ -105,6 +105,11 @@ A number greater than 10k. Max number of predictions that the HyperMapper intern
   "optimization_iterations": 5
   ```
 
+* **time_budget**: [float][-1][][-1] Max number of minutes that HyperMapper is allowed to run for. If -1, the runtime will not be limited
+  ```bash
+  "time_budget": 60
+  ```
+
 * **number_of_repetitions**: [integer][1][][1] Usually a number between 1 and 5. The number of times HyperMapper runs a single sample of the search space. For statistical significance, it may be useful to run a sample several times. The mean or the median of the multiple runs is taken by HyperMapper. Execution time is negatively affected by a high number of repetitions. This feature is not yet implemented.
   ```bash
   "number_of_repetitions": 3
