@@ -73,9 +73,11 @@ x1,x2
 x1,x2,f1_value,f2_value,Valid
 3,7,39,-9,True
 ...
+**HyperMapper**
+End of HyperMapper
 ```
 
-Note that the black-box function must return the value of all of the optimization metrics and the feasible flag to HyperMapper.
+Note that the black-box function must return the value of all of the optimization metrics and the feasible flag to HyperMapper. HyperMapper sends an "End of HyperMapper" message once optimization is done.
 
 ### Run HyperMapper
 
