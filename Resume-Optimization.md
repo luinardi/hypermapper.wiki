@@ -27,4 +27,4 @@ Resumed optimization, number of samples = 16 ......
 ```
 Based on the number of samples already explored, HyperMapper will automatically determine whether it should resume from the design of experiment phase or the optimization phase.
 
-**Note.** The resume optimization feature is only available for the bayesian_optimization and prior_guided_optimization methods for now.
+**Note.** The resume optimization feature is only available for the bayesian_optimization method for now.
