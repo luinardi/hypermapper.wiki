@@ -9,4 +9,4 @@ Regression model on Value. Features names: ['x1', 'x2'], feature importances: [0
 ```
 HyperMapper will print this line every time the model is trained, i.e., at the start of each optimization iteration. So, it is also possible to see how the importances shift as the space is explored and the model is refined.
 
-**Note:** this feature only works with the default Random Forest model.
+**Note:** this feature only works with the default Random Forests model.
