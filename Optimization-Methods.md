@@ -73,7 +73,7 @@ weights to use in the scalarization of the optimization objectives. Must match t
 
 ## Evolutionary Optimization
 
-Evolutionary optimization is another lightweight optimization method for black-box functions that are cheap to evaluate. HyperMapper implements a variant of the tournament selection evolutionary algorithm proposed by [Real _et al._](https://arxiv.org/pdf/1802.01548v7.pdf). The algorithm randomly samples a number of configurations from the search space, then successively selects a random batch of these configurations to mutate for a number of generations. At each generation, the worst or the oldest configuration is removed from the population and a new child is added. The population size, number of mutation generations, the mutation rate, the size of the random batch sampled at each generation as well as whether to use crossover and whether to remove the worst or oldest configuration from the population in each generation can be controlled in the json file:
+Evolutionary optimization is another lightweight optimization method for black-box functions that are cheap to evaluate. HyperMapper implements a variant of the tournament selection evolutionary algorithm proposed by [Real _et al._](https://arxiv.org/pdf/1802.01548v7.pdf). The algorithm randomly samples a number of configurations from the search space, then successively selects a random batch of these configurations to mutate for a number of generations. At each generation, the worst or the oldest configuration is removed from the population and a new child is added. The  following parameters can be controlled in the json file:
 
 
 
