@@ -54,6 +54,10 @@ HyperMapper provides a few advanced features that can be used to make the search
 
 - **Prior Injection.** HyperMapper allows users to inject their knowledge into the optimization process. This is done via a prior distribution that informs where in the input space the user expects to find "good" function values. The prior helps guide optimization towards "good" regions of the space, speeding up convergence. Even if the prior is wrong, HyperMapper is robust and will still find "good" performing configurations. See [this page](https://github.com/luinardi/hypermapper/wiki/Prior-Injection), for details on prior injection.
 
+### Handling Discrete Parameters
+
+We recommend users avoid discrete parameters with hundreds of possible values in its range. From our past experience, this type of parameter leads to degraded performance, further, it is often possible to prune the possible values of these parameters to facilitate optimization without losing much in terms of performance. Pruning leads to more thoughtful design of the search space and consequently better optimization. However, pruning is not possible in some applications and then discrete parameters with large ranges are required. In these cases, generating the JSON configuration file manually can become cumbersome, instead, we recommend using a script to automatically generate the JSON file. We provide an example on how to do that [here](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/demo/demo_jupyter_notebook2020.ipynb). 
+
 ### Debugging
 
 HyperMapper writes all execution information to a "hypermapper_logfile.log" file. In this file, you will find a log of the output of HyperMapper as well as additional internal information. If you run into any issues while running HyperMapper, you can check this file for more information. Additionally, you can ask HyperMapper to print the importance of each input parameter for optimization in this file, by using the ```print_parameter_importance``` field, see [this page](https://github.com/luinardi/hypermapper/wiki/Parameter-Importance) for more information. The most common errors new users run into are:
