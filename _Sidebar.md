@@ -3,6 +3,8 @@
 
 [[Jupyter Notebook Demo]]
 
+[[Newbie Guide]]
+
 # Overview
 [[Home]]
 
