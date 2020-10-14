@@ -1,4 +1,4 @@
-This page provides general guidelines on how to best use HyperMapper on a new application. These guidelines are answers to common questions new users have when adopting HyperMapper. [Contact us](https://github.com/luinardi/hypermapper_dev/wiki/Contact) if you have doubts that are not covered on this page.
+This page provides general guidelines on how to best use HyperMapper on a new application. These guidelines are answers to common questions new users have when adopting HyperMapper. We assume users have already [installed HyperMapper](https://github.com/luinardi/hypermapper/wiki/Install-HyperMapper) in this guide. [Contact us](https://github.com/luinardi/hypermapper_dev/wiki/Contact) if you have doubts that are not covered on this page.
 
 ### Before starting
 
