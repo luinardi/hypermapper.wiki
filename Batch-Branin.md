@@ -1,4 +1,4 @@
-In this example, we show how to use HyperMapper's [batch function evaluations](TBD) in the optimization of the [Branin](https://www.sfu.ca/~ssurjano/branin.html) function. We look for minimizing the value of this function given two parameters x1, x2.
+In this example, we show how to use HyperMapper's [batch function evaluations](https://github.com/luinardi/hypermapper/wiki/Parallel-Function-Evaluations) in the optimization of the [Branin](https://www.sfu.ca/~ssurjano/branin.html) function. We look for minimizing the value of this function given two parameters x1, x2.
 
 ### The Objective Function
 In order to leverage HyperMapper's batch evaluations, we must implement a python method that receives several configurations to evaluate as input and returns the value of all configurations as output:
