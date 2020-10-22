@@ -1,4 +1,4 @@
-HyperMapper supports parallel function evaluations, in case users want to perform multiple evaluations of an expensive black-box function in parallel. This is controlled by the ```evaluations_per_optimization_iteration``` field in the json:
+HyperMapper supports batch optimization, in case users want to perform multiple evaluations of an expensive black-box function in parallel. This is controlled by the ```evaluations_per_optimization_iteration``` field in the json:
 
 <pre>
 {
@@ -19,11 +19,11 @@ HyperMapper supports parallel function evaluations, in case users want to perfor
 }
 </pre>
 
-This field dictates how many function evaluations HyperMapper will request at each optimization iteration. Users can set this field to have HyperMapper request multiple configuration evaluations at once then implement a method that evaluates the requested configurations in parallel. Both [Default](https://github.com/luinardi/hypermapper/wiki/Quick-Start-Guide) and [Client-Server](https://github.com/luinardi/hypermapper/wiki/Client%E2%80%90Server-Mode) HyperMapper modes support parallel function evaluations. Each optimization mode has its own interface for parallel function evaluations.
+This field dictates how many function evaluations HyperMapper will request at each optimization iteration. Users can set this field to have HyperMapper request a batch of ```evaluations_per_optimization_iteration``` configurations at once then implement a method that evaluates the requested configurations in parallel. Both [Default](https://github.com/luinardi/hypermapper/wiki/Quick-Start-Guide) and [Client-Server](https://github.com/luinardi/hypermapper/wiki/Client%E2%80%90Server-Mode) HyperMapper modes support parallel function evaluations. Each optimization mode has its own interface for parallel function evaluations.
 
 ### Default mode
 
-To perform multiple evaluations per iteration in default mode, users must provide a Python method to HyperMapper with the following interface:
+To use batch optimization in default mode, users must provide a Python method to HyperMapper with the following interface:
 * **Input.** A single dictionary. The keys of the dictionary will be the names of the input parameters defined in the json. Each key will hold a list of values containing the value of the parameter for each configuration.
 * **Output.** A dictionary with the names of the optimization objectives as keys. Each key holds a list of values containing the value of the objective for each configuration. If the application has [feasibility constraints](https://github.com/luinardi/hypermapper/wiki/Chakong%E2%80%90Haimes), the output dictionary should also contain a key and list of values for the feasibility indicator. If the application contains a single objective and no feasibility constraints, then the output can be simply a list with the function value for each configuration.
 
