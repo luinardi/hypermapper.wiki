@@ -24,6 +24,8 @@
 
 [[Resume Optimization]]
 
+[[Parallel Function Evaluations]]
+
 [[Publications]]
 
 # Scripts
@@ -71,6 +73,10 @@
 ### Client-Server Mode
 
 [[Client‐Server Chakong‐Haimes]]
+
+### Parallel Function Evaluations
+
+[[Batch Branin]]
 
 # Use Cases 
 
