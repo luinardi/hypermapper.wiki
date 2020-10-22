@@ -19,7 +19,7 @@ HyperMapper supports parallel function evaluations, in case users want to perfor
 }
 </pre>
 
-This field dictates how many function evaluations HyperMapper will perform at each optimization iteration. Users can set this field to have HyperMapper request multiple configurations at once then implement a method that evaluates the requested configurations in parallel. Both [Default](https://github.com/luinardi/hypermapper/wiki/Quick-Start-Guide) and [Client-Server](https://github.com/luinardi/hypermapper/wiki/Client%E2%80%90Server-Mode) HyperMapper modes support parallel function evaluations. Each optimization mode has its own interface for parallel function evaluations.
+This field dictates how many function evaluations HyperMapper will perform at each optimization iteration. Users can set this field to have HyperMapper request multiple configuration evaluations at once then implement a method that evaluates the requested configurations in parallel. Both [Default](https://github.com/luinardi/hypermapper/wiki/Quick-Start-Guide) and [Client-Server](https://github.com/luinardi/hypermapper/wiki/Client%E2%80%90Server-Mode) HyperMapper modes support parallel function evaluations. Each optimization mode has its own interface for parallel function evaluations.
 
 ### Default mode
 
