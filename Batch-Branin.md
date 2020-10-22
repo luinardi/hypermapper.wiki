@@ -1,4 +1,4 @@
-In this example, we show how to use HyperMapper's [batch function evaluations](https://github.com/luinardi/hypermapper/wiki/Parallel-Function-Evaluations) in the optimization of the [Branin](https://www.sfu.ca/~ssurjano/branin.html) function. We look for minimizing the value of this function given two parameters x1, x2. Additionally, we will evaluate multiple configurations at each optimization iteration.
+In this example, we show how to use HyperMapper's [batch function evaluations](https://github.com/luinardi/hypermapper/wiki/Parallel-Function-Evaluations) in the optimization of the [Branin](https://www.sfu.ca/~ssurjano/branin.html) function. We look for minimizing the value of this function given two parameters x1, x2, and at each iteration, we will evaluate two configurations. 
 
 ### The Objective Function
 In order to leverage HyperMapper's batch evaluations, we must implement a python method that receives several configurations to evaluate as input and returns the value of all configurations as output:
@@ -60,3 +60,28 @@ An example of stdout output can be found [here](https://github.com/luinardi/hype
 
 The result of this script is a csv file called [batch_branin_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/batch_branin/batch_branin_output_samples.csv).
 
+### Extending to the Multi-objective Case
+
+If the application has multiple objectives, the output of the python method has to be a dictionary of lists. The keys of this dictionary must be the optimization objectives, including the feasibility constraint if present. Each key must hold a list of value of size ```evaluations_per_optimization_iteration```, containing the objective values for each configuration. For example, using the [chakong-haimes](https://github.com/luinardi/hypermapper/wiki/Chakong%E2%80%90Haimes) function:
+
+```python
+def chakong_haimes(X):
+    outputs = {}
+    outputs['f1_value'] = []
+    outputs['f2_value'] = []
+    outputs['Valid'] = []
+    for idx in range(len(X['x1'])):
+        x1 = X['x1'][idx]
+        x2 = X['x2'][idx]
+        # check constraints
+        g1 = x1*x1 + x2*x2 <= 225
+        g2 = x1 - 3*x2 + 10 <= 0
+        valid = g1 and g2
+
+        outputs = {}
+        outputs['f1_value'].append(f1_value)
+        outputs['f2_value'].append(f2_value)
+        outputs['Valid'].append(valid)
+
+    return outputs
+```
