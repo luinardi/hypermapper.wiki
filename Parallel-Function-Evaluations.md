@@ -50,4 +50,6 @@ x1,x2,Value
 -8,20,463
 ```
 
-See [this page](https://github.com/luinardi/hypermapper/wiki/Client%E2%80%90Server-Mode) for details on the client-server mode and implementation examples. All of the client examples support batch optimization.
+See [this page](https://github.com/luinardi/hypermapper/wiki/Client%E2%80%90Server-Mode) for details on the client-server mode and implementation examples. All of the client examples support multiple evaluations per iteration.
+
+**Note**. Note that HyperMapper does not perform the parallel evaluation itself, instead, HyperMapper sends a batch of configurations to the user method or the client so that users can control the evaluation, including running evaluations in parallel.
