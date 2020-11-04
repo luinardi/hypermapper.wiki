@@ -66,10 +66,6 @@
 
 [[Chakong‐Haimes]]
 
-### Focus on Portion of the Pareto
-
-[[Bounding the Multi‐objective Branin Function]]
-
 ### Client-Server Mode
 
 [[Client‐Server Chakong‐Haimes]]
@@ -77,6 +73,10 @@
 ### Parallel Function Evaluations
 
 [[Batch Branin]]
+
+### Focus on Portion of the Pareto
+
+[[Bounding the Multi‐objective Branin Function]]
 
 # Use Cases 
 
