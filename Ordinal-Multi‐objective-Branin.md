@@ -51,11 +51,11 @@ python3 example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multio
 
 An example of stdout output can be found [here](https://github.com/luinardi/hypermapper/blob/master/example_output/synthetic/ordinal_multiobjective_branin/output_ordinal_multiobjective_branin.txt). 
 
-The result of this script is a csv file called [ordinal_multiobjective_branin_output_dse_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_multiobjective_branin_output_pareto.csv). 
+The result of this script is a csv file called [ordinal_multiobjective_branin_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_multiobjective_branin_output_samples.csv). 
 
 ### Compute Pareto
 
-After running HyperMapper, we can compute the Pareto front of the DSE using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
+After running HyperMapper, we can compute the Pareto front using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
 
 ```bash
 python3 scripts/compute_pareto.py example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
@@ -63,10 +63,10 @@ python3 scripts/compute_pareto.py example_scenarios/synthetic/ordinal_multiobjec
 The result of this script is a csv file called [ordinal_multiobjective_branin_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_multiobjective_branin_output_pareto.csv). 
 
 ### Visualize Pareto
-We can also visualize the Pareto front using the [plot_dse.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_dse.py) script:
+We can also visualize the Pareto front using the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script:
 
 ```bash
-python3 scripts/plot_dse.py example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
+python3 scripts/plot_pareto.py example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
 ```
 The result of this script is a pdf image [ordinal_multiobjective_branin_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_multiobjective_branin_output_pareto.pdf).
 
