@@ -51,7 +51,7 @@ python3 example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multio
 
 An example of stdout output can be found [here](https://github.com/luinardi/hypermapper/blob/master/example_output/synthetic/ordinal_multiobjective_branin/output_ordinal_multiobjective_branin.txt). 
 
-The result of this script is a csv file called [ordinal_multiobjective_branin_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_branin_output_samples.csv). 
+The result of this script is a csv file called [ordinal_multiobjective_branin_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_branin_output_dse_samples.csv). 
 
 ### Compute Pareto
 
