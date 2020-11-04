@@ -65,7 +65,7 @@ python3 example_scenarios/synthetic/multiobjective_branin/multiobjective_branin.
 
 An example of stdout output can be found [here](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json). 
 
-The result of this script is a csv file called [multiobjective_branin_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/multiobjective_branin/multiobjective_branin_output_samples.csv). 
+The result of this script is a csv file called [multiobjective_branin_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/multiobjective_branin/multiobjective_branin_output_dse_samples.csv). 
 
 ### Compute Pareto
 
