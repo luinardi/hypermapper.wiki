@@ -78,11 +78,11 @@ python3 example_scenarios/synthetic/dtlz1/dtlz1.py
 
 An example of stdout output can be found [here](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/output_dtlz1.txt). 
 
-The result of this script is a csv file called [dtlz1_output_dse_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/dtlz1_output_dse_samples.csv). 
+The result of this script is a csv file called [dtlz1_output_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/dtlz1_output_dse_samples.csv). 
 
 ### Compute Pareto
 
-After running HyperMapper, we can compute the Pareto front of the DSE using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
+After running HyperMapper, we can compute the Pareto front using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
 
 ```bash
 python3 scripts/compute_pareto.py https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
@@ -90,10 +90,10 @@ python3 scripts/compute_pareto.py https://github.com/luinardi/hypermapper/blob/m
 The result of this script is a csv file called [dtlz1_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/dtlz1_output_pareto.csv). 
 
 ### Visualize Pareto
-We can also visualize the Pareto front using the [plot_dse.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_dse.py) script:
+We can also visualize the Pareto front using the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script:
 
 ```bash
-python3 scripts/plot_dse.py https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
+python3 scripts/plot_pareto.py https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
 ```
 The result of this script is a pdf image [dtlz1_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/dtlz1_output_pareto.pdf).
 
