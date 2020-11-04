@@ -34,7 +34,7 @@
 
 # Plots
 
-[[Plot Regret]]
+[[Plot Optimization Results]]
 
 [[Plot Pareto]]
 
