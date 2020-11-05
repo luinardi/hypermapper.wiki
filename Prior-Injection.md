@@ -110,18 +110,3 @@ The prior is a list of probabilities, with the probability of each ordinal/categ
 },
 ```
 
-### Prior-guided Optimization Hyperparameters
-
-There are three main hyperparameters that affect the behavior of HyperMapper's Prior-guided Optimization:
-- **Model weight.** Controls how much weight is given to the model over the prior in HyperMapper. Larger values will give more importance to the prior during optimization. As optimization progresses, HyperMapper will gradually give more importance to the model over the prior.
-```
-"model_posterior_weight": 10
-```
-- **Model "good" quantile.** Controls how HyperMapper defines "good" values and "bad" values in its probabilistic model. Lower values for this hyperparameter will cause HyperMapper to explore the space more broadly, but lead to less fine-tuned solutions.
-```
-"model_good_quantile": 0.05
-```
-- **Prior estimation quantile.** Controls the quantile of points considered "good" when using ```estimate``` for the prior. Lower values mean less points are considered "good" and lead to a more sharply-peaked prior.
-```
-"prior_estimation_quantile": 0.1
-```
