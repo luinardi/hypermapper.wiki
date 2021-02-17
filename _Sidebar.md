@@ -28,6 +28,8 @@
 
 [[Publications]]
 
+[[New pip Functionalities]]
+
 # Scripts
 
 [[Compute Pareto]]
