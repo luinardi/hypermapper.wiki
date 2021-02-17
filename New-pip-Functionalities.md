@@ -51,7 +51,7 @@ hm-plot-pareto
 ```
 #### Plot Hypervolume Indicator
 
-Users can now [compute](https://github.com/luinardi/hypermapper/wiki/Plot-HVI) the Hypervolume Indicator (HVI) for different explorations of HyperMapper using:
+Users can now [plot](https://github.com/luinardi/hypermapper/wiki/Plot-HVI) the Hypervolume Indicator (HVI) for different explorations of HyperMapper using:
 ```
 hm-plot-hvi
 ```
