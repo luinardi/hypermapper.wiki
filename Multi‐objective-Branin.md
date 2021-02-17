@@ -56,10 +56,8 @@ Note that "optimization_objectives" informs HyperMapper about the number and nam
 You can find this json in [multiobjective_branin_scenario.json](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json).
 ### Run HyperMapper
 
-Remember to add the scripts folder to your $PYTHONPATH. In order to run this example, we use:
-
+In order to run this example, we use:
 ```bash
-cd $HYPERMAPPER_HOME
 python3 example_scenarios/synthetic/multiobjective_branin/multiobjective_branin.py
 ```
 
