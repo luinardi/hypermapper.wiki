@@ -1,3 +1,12 @@
+## Using pip
+
+We recommend installing HyperMapper with pip:
+```
+pip install hypermapper
+```
+
+## Using Conda
+
 ### Dependencies: 
 In general, the use of Conda is recommended because it provides user-friendly access to a wealth of packages from the scientific Python ecosystem. Conda is a good default choice in Linux and OSX. Tested and preferred install anaconda3-4.8.3, other versions of anaconda3 should just work. 
 
