@@ -43,7 +43,7 @@ hm-plot-optimization-results /path/to/configuration_file
 #### Pareto front
 Users can now [compute](https://github.com/luinardi/hypermapper/wiki/Compute-Pareto) the Pareto front for applications with two objectives using:
 ```
-hm-compute-pareto
+hm-compute-pareto /path/to/configuration_file
 ```
 and [plot the Pareto](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto) front using:
 ```
