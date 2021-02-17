@@ -54,7 +54,7 @@ The result of this script is a csv file called [ordinal_multiobjective_branin_ou
 
 ### Compute Pareto
 
-After running HyperMapper, we can compute the Pareto front using: 
+After running HyperMapper, we can [compute the Pareto front](https://github.com/luinardi/hypermapper/wiki/Compute-Pareto) using: 
 
 ```bash
 hm-compute-pareto example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
@@ -62,7 +62,7 @@ hm-compute-pareto example_scenarios/synthetic/ordinal_multiobjective_branin/ordi
 The result of this script is a csv file called [ordinal_multiobjective_branin_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_branin_output_pareto.csv). 
 
 ### Visualize Pareto
-We can also visualize the Pareto front using:
+We can also [visualize the Pareto front](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto) using:
 
 ```bash
 hm-plot-pareto example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
