@@ -81,7 +81,7 @@ We can also [visualize the Pareto front](https://github.com/luinardi/hypermapper
 ```bash
 hm-plot-pareto example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json
 ```
-The result of this script is a pdf image [multiobjective_branin_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/multiobjective_branin/multiobjective_branin_output_pareto.pdf) that represents the Pareto front and the samples drawn. More information on the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script can be found [here](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto).
+The result of this script is a pdf image [multiobjective_branin_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/multiobjective_branin/multiobjective_branin_output_pareto.pdf) that represents the Pareto front and the samples drawn. 
 
 Other data visualizations and statistics are available out-of-the-box in HyperMapper. To have an idea look at the [example_outputs](https://github.com/luinardi/hypermapper/tree/master/example_outputs) folder. 
 
