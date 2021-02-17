@@ -41,9 +41,8 @@ Note that the only addition to the json are the priors for the input parameters,
 
 ### Run HyperMapper
 
-Remember to add the scripts folder to your $PYTHONPATH. In order to run this example, we use:
+In order to run this example, we use:
 ```bash
-cd $HYPERMAPPER_HOME
 python3 example_scenarios/synthetic/currinexp/currinexp.py
 ```
 
