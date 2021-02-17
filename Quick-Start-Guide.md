@@ -3,15 +3,8 @@ You are looking for a parameter setting that minimizes some performance metric o
 ### Install: 
 Tested on Linux and MacOS. HyperMapper is all in Python it should run on other systems too. 
 ```bash
-git clone https://github.com/luinardi/hypermapper.git
-cd hypermapper
-export HYPERMAPPER_HOME=/path/to/hypermapper
-export PYTHONPATH=$PYTHONPATH:/path/to/hypermapper/scripts
+pip install hypermapper
 ```
-
-Dependencies: 
-* **anaconda3-4.4.0** (for Python 3, Numpy, Matplotlib, etc.). 
-HyperMapper is written in python 3 and it is not compatible with python 2. 
 
 For a more detailed install look [here](https://github.com/luinardi/hypermapper/wiki/Install-HyperMapper).
 
