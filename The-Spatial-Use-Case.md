@@ -44,9 +44,8 @@ After the script finishes, the result of the optimization will be saved in `spat
 
 ### Visualize Pareto for Slices vs Cycles
 ```bash
-cd $HYPERMAPPER_HOME
-python scripts/compute_pareto.py $SPATIAL_HOME/dse_hm/GEMM.json 
-python scripts/plot_dse.py $SPATIAL_HOME/dse_hm/GEMM.json 
+hm-compute-pareto $SPATIAL_HOME/dse_hm/GEMM.json 
+hm-plot-pareto $SPATIAL_HOME/dse_hm/GEMM.json 
 cd $SPATIAL_HOME/gen/GEMM/
 ```
 A pareto front plot will be stored as `all_GEMM_output_pareto.pdf` in the app's generated directory. 
