@@ -57,9 +57,8 @@ You can find this json in [chakong_haimes_scenario.json](https://github.com/luin
 
 ### Run HyperMapper
 
-Remember to add the scripts folder to your $PYTHONPATH. In order to run this example, we use:
+In order to run this example, we use:
 ```bash
-cd $HYPERMAPPER_HOME
 python3 example_scenarios/synthetic/chakong_haimes/chakong_haimes.py
 ```
 
@@ -68,17 +67,17 @@ An example of stdout output can be found [here](https://github.com/luinardi/hype
 The result of this script is a csv file called [chakong_haimes_output_dse_samples.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/chakong_haimes/chakong_haimes_output_dse_samples.csv).
 
 ### Compute Pareto
-After running HyperMapper, we can compute the Pareto front of the DSE using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
+After running HyperMapper, we can [compute the Pareto front](https://github.com/luinardi/hypermapper/wiki/Compute-Pareto) using: 
 
 ```bash
-python3 scripts/compute_pareto.py example_scenarios/synthetic/chakong_haimes/chakong_haimes_scenario.json
+hm-compute-pareto example_scenarios/synthetic/chakong_haimes/chakong_haimes_scenario.json
 ```
 The result of this script is a csv file called [chakong_haimes_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/chakong_haimes/chakong_haimes_output_pareto.csv). Note that the pareto front contains only feasible points.
 
 ### Visualize Pareto
-We can also visualize the Pareto front using the [plot_dse.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_dse.py) script:
+We can also [visualize the Pareto front](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto) using:
 
 ```bash
-python3 scripts/plot_dse.py example_scenarios/synthetic/chakong_haimes/chakong_haimes_scenario.json
+hm-plot-pareto example_scenarios/synthetic/chakong_haimes/chakong_haimes_scenario.json
 ```
 The result of this script is a pdf image [chakong_haimes_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/chakong_haimes/chakong_haimes_output_pareto.pdf).
