@@ -39,9 +39,8 @@ You can find this json in [currinexp_scenario.json](https://github.com/luinardi/
 
 ### Run HyperMapper
 
-Remember to add the scripts folder to your $PYTHONPATH. In order to run this example, we use:
+In order to run this example, we use:
 ```bash
-cd $HYPERMAPPER_HOME
 python3 example_scenarios/synthetic/currinexp/currinexp.py
 ```
 
