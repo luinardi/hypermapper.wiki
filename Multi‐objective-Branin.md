@@ -70,7 +70,7 @@ The result of this script is a csv file called [multiobjective_branin_output_sam
 After running HyperMapper, we can compute the Pareto front using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
 
 ```bash
-python3 scripts/compute_pareto.py example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json
+hm-compute-pareto example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json
 ```
 The result of this script is a csv file called [multiobjective_branin_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/multiobjective_branin/multiobjective_branin_output_pareto.csv). Currently, the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script only works for applications with two objectives.
 
@@ -80,7 +80,7 @@ More information on the [compute_pareto.py](https://github.com/luinardi/hypermap
 We can also visualize the Pareto front using the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script:
 
 ```bash
-python3 scripts/plot_pareto.py example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json
+hm-plot-pareto example_scenarios/synthetic/multiobjective_branin/multiobjective_branin_scenario.json
 ```
 The result of this script is a pdf image [multiobjective_branin_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/multiobjective_branin/multiobjective_branin_output_pareto.pdf) that represents the Pareto front and the samples drawn. More information on the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script can be found [here](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto).
 
