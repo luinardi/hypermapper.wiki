@@ -70,9 +70,8 @@ You can find this json in [dtlz1_scenario.json](https://github.com/luinardi/hype
 
 ### Run HyperMapper
 
-Remember to add the scripts folder to your $PYTHONPATH. In order to run this example, we use:
+In order to run this example, we use:
 ```bash
-cd $HYPERMAPPER_HOME
 python3 example_scenarios/synthetic/dtlz1/dtlz1.py
 ```
 
@@ -82,18 +81,18 @@ The result of this script is a csv file called [dtlz1_output_samples.csv](https:
 
 ### Compute Pareto
 
-After running HyperMapper, we can compute the Pareto front using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
+After running HyperMapper, we can [compute the Pareto front](https://github.com/luinardi/hypermapper/wiki/Compute-Pareto) using: 
 
 ```bash
-python3 scripts/compute_pareto.py https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
+hm-compute-pareto example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
 ```
 The result of this script is a csv file called [dtlz1_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/dtlz1_output_pareto.csv). 
 
 ### Visualize Pareto
-We can also visualize the Pareto front using the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script:
+We can also [visualize the Pareto front](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto) using:
 
 ```bash
-python3 scripts/plot_pareto.py https://github.com/luinardi/hypermapper/blob/master/example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
+hm-plot-pareto example_scenarios/synthetic/dtlz1/dtlz1_scenario.json
 ```
 The result of this script is a pdf image [dtlz1_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/dtlz1/dtlz1_output_pareto.pdf).
 
