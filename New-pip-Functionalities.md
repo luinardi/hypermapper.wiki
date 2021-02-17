@@ -37,7 +37,7 @@ hypermapper /path/to/configuration_file
 #### Plot optimization results
 Users can now [plot the optimization results for mono-objective applications](https://github.com/luinardi/hypermapper/wiki/Plot-Optimization-Results) using:
 ```
-hm-plot-optimization-results
+hm-plot-optimization-results /path/to/configuration_file
 ```
 
 #### Pareto front
@@ -47,11 +47,11 @@ hm-compute-pareto
 ```
 and [plot the Pareto](https://github.com/luinardi/hypermapper/wiki/Plot-Pareto) front using:
 ```
-hm-plot-pareto
+hm-plot-pareto /path/to/configuration_file
 ```
 #### Plot Hypervolume Indicator
 
 Users can now [plot](https://github.com/luinardi/hypermapper/wiki/Plot-HVI) the Hypervolume Indicator (HVI) for different explorations of HyperMapper using:
 ```
-hm-plot-hvi
+hm-plot-hvi /path/to/configuration_file
 ```
