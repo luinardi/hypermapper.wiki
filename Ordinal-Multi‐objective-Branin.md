@@ -43,9 +43,8 @@ You can find this json in [ordinal_multiobjective_branin_scenario.json](example_
 
 ### Run HyperMapper
 
-Remember to add the scripts folder to your $PYTHONPATH. In order to run this example, we use:
+In order to run this example, we use:
 ```bash
-cd $HYPERMAPPER_HOME
 python3 example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin.py
 ```
 
@@ -55,18 +54,18 @@ The result of this script is a csv file called [ordinal_multiobjective_branin_ou
 
 ### Compute Pareto
 
-After running HyperMapper, we can compute the Pareto front using the [compute_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/compute_pareto.py) script: 
+After running HyperMapper, we can compute the Pareto front using: 
 
 ```bash
-python3 scripts/compute_pareto.py example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
+hm-compute-pareto example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
 ```
 The result of this script is a csv file called [ordinal_multiobjective_branin_output_pareto.csv](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_branin_output_pareto.csv). 
 
 ### Visualize Pareto
-We can also visualize the Pareto front using the [plot_pareto.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_pareto.py) script:
+We can also visualize the Pareto front using:
 
 ```bash
-python3 scripts/plot_pareto.py example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
+hm-plot-pareto example_scenarios/synthetic/ordinal_multiobjective_branin/ordinal_multiobjective_branin_scenario.json
 ```
 The result of this script is a pdf image [ordinal_multiobjective_branin_output_pareto.pdf](https://github.com/luinardi/hypermapper/blob/master/example_outputs/synthetic_functions/ordinal_multiobjective_branin/ordinal_branin_output_pareto.pdf).
 
