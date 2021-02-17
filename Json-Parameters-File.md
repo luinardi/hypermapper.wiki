@@ -473,3 +473,31 @@ Number of samples to pick for tournament selection. If using crossover, must be 
   ```bash
   "batch_size": 3
   ```
+
+* **profiling**: [boolean][false].
+Run a profiling run of hypermapper, displaying the time allocation between different parts of the application.
+  Example: 
+  ```bash
+  "profiling": true
+  ```
+
+* **profiling_file**: [string]["profiles/profile.csv"]
+The name of the profiling output file.
+  Example: 
+  ```bash
+  "profiling_file": "profiling_data.csv"
+  ```
+
+* **append_profiles**: [boolean][false].
+For profiling runs, whether to append output of the next profiling run to the same file as the previous one.
+  Example: 
+  ```bash
+  "append_profiles": true
+  ```
+
+* **noise**: [boolean][true].
+Whether the function is assumed to be noisy or not.
+  Example: 
+  ```bash
+  "noise": false
+  ```
