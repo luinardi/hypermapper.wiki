@@ -9,7 +9,7 @@ The input to the script is:
 ### Example 1: 
 
 ```bash
-python3 scripts/plot_optimization_results.py -j example_scenarios/quick_start/branin_scenario.json -i branin_outputs
+hm-plot-optimization-results -j example_scenarios/quick_start/branin_scenario.json -i branin_outputs
 ```
 This will plot an image with the mean regret and standard deviation across all output files in the `branin_outputs` directory:
 
@@ -18,7 +18,7 @@ This will plot an image with the mean regret and standard deviation across all o
 ### Example 2: 
 
 ```bash
-python3 scripts/plot_optimization_results.py -j example_scenarios/quick_start/branin_scenario.json -i branin_outputs_rf branin_outputs_gp
+hm-plot-optimization-results -j example_scenarios/quick_start/branin_scenario.json -i branin_outputs_rf branin_outputs_gp
 ```
 This will plot an image with a comparison of the mean regret and standard deviation across the files in the `branin_outputs_rf` and `branin_outputs_gp` directories:
 
