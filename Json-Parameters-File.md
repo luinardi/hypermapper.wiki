@@ -501,3 +501,8 @@ Whether the function is assumed to be noisy or not.
   ```bash
   "noise": false
   ```
+
+* **number_of_cpus**: [integer][0][][0] This is the number of cpus to use. If 0 it means to let HyperMapper decide (querying the system), otherwise if forces the number of cpus to this number.
+  ```bash
+  "number_of_cpus": 4
+  ```
