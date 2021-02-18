@@ -26,7 +26,7 @@ This will plot an image with a comparison of the mean regret and standard deviat
 
 ## Optional parameters
 
-The [plot_optimization_results.py](https://github.com/luinardi/hypermapper/blob/master/scripts/plot_optimization_results.py) script also supports a number of optional arguments:
+The method also supports a number of optional arguments:
 * `--labels` or `-l` followed by a list of strings. A list of labels, one for each directory, containing the labels to use in the plot legend. Default: directory names.
 * `--minimum` or `-min` followed by a number. The true minimum of the function used to compute regret. Default: 0.
 * `--output_file` or `-o` followed by a string. The name of the output image file. Default: "[application_name]_regret.pdf".
