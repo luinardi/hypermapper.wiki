@@ -506,3 +506,17 @@ Whether the function is assumed to be noisy or not.
   ```bash
   "number_of_cpus": 4
   ```
+
+* **print_best**: [boolean,string]["auto"].
+Whether to print out the best point found after optimization. By default, it will be printed if running on default mode and will not be printed if running on client-server mode. The best point is always written on the logfile.
+  Example: 
+  ```bash
+  "print_best": true
+  ```
+
+* **print_posterior_best**: [boolean][false].
+Whether to print out the best point according to HyperMapper's posterior model's mean after optimization. The best point is computed using HyperMapper's local search.
+  Example: 
+  ```bash
+  "print_posterior_best": true
+  ```
