@@ -60,7 +60,8 @@ pip install matplotlib
 pip install ply 
 pip install jsonschema 
 pip install pandas 
-pip install sklearn 
+pip install sklearn
+pip install statsmodels
 pip install gpy
 pip install pydoe
 ```
