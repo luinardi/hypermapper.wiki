@@ -30,7 +30,7 @@
 
 [[New pip Functionalities]]
 
-[[Optimization Best Point]]
+[[Print Best Point]]
 
 # Scripts
 
