@@ -13,7 +13,7 @@ Setting this field to true will make HyperMapper always print this message, even
 
 ### Best Point According to the Model
 
-It is also possible to ask HyperMapper to compute the best point according to the internal model used for Bayesian Optimization. This can be activated using the `print_posterior_best` field in the json:
+It is also possible to ask HyperMapper to compute the best point according to the model used for Bayesian Optimization once optimization finishes. This can be activated using the `print_posterior_best` field in the json:
 ```
 "print_posterior_best": true
 ```
