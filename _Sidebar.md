@@ -30,6 +30,8 @@
 
 [[New pip Functionalities]]
 
+[[Optimization Best Point]]
+
 # Scripts
 
 [[Compute Pareto]]
