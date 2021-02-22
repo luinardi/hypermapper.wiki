@@ -1,4 +1,4 @@
-HyperMapper by default computes the best point it found during optimization for mono-objective applications. If HyperMapper is running on default mode, this result is automatically returned once optimization finishes. For example, after optimization HyperMapper will print something like:
+HyperMapper by default computes the best point found during optimization for mono-objective applications. If HyperMapper is running on default mode, this result is automatically returned once optimization finishes. For example, after optimization HyperMapper will print something like:
 ```
 Best point found:
 x1,x2,Value
