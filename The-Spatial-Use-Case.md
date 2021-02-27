@@ -23,7 +23,7 @@ git submodule update --init
 
 ### Setup HyperMapper
 
-Install HyperMapper following our [installation guide](hhttps://github.com/luinardi/hypermapper/wiki/Install-HyperMapper).  Be sure to install from the source repo, rather than Conda, as Spatial currently relies on this old method of installation.
+Install HyperMapper following our [installation guide](https://github.com/luinardi/hypermapper/wiki/Install-HyperMapper).  Be sure to install from the source repo, rather than Conda, as Spatial currently relies on this old method of installation.
 
 Set the HYPERMAPPER_HOME environment variable:
 ```bash
