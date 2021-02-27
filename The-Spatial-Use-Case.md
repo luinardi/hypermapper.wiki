@@ -47,5 +47,8 @@ After the script finishes, the result of the optimization will be saved in `spat
 hm-compute-pareto $SPATIAL_HOME/dse_hm/GEMM.json 
 hm-plot-pareto $SPATIAL_HOME/dse_hm/GEMM.json 
 cd $SPATIAL_HOME/gen/GEMM/
+
+# hm-compute-pareto and hm-plot-pareto are located in $HYPERMAPPER_HOME/scripts/compute_pareto.py 
+# and $HYPERMAPPER_HOME/scripts/plot_pareto.py, if you are working without a pip installation of Hypermapper
 ```
 A pareto front plot will be stored as `all_GEMM_output_pareto.pdf` in the app's generated directory. 
