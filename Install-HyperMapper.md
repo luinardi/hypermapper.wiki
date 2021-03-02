@@ -5,7 +5,7 @@ We recommend installing HyperMapper with pip:
 pip install hypermapper
 ```
 
-We recommend using pip version 20.1 or higher.
+We recommend using pip version 18 or higher.
 
 ## Using Conda
 
