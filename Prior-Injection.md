@@ -6,7 +6,7 @@ For more details on how HyperMapper leverages the prior knowledge during optimiz
 title   = {Bayesian Optimization with a Prior for the Optimum},
 author  = {Artur Souza and Luigi Nardi and Leonardo B. Oliveira and Kunle Olukotun and Marius Lindauer and Frank Hutter},
 journal = {arXiv preprint arXiv:2006.14608},
-year    = {2020}
+year    = {2021}
 } 
 ```
 PrBO's open-source code is released as part of HyperMapper. 
