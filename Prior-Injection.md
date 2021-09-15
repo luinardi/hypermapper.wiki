@@ -2,10 +2,10 @@ HyperMapper allows users to inject their knowledge into the optimization process
 
 For more details on how HyperMapper leverages the prior knowledge during optimization, we refer to our PrBO (Prior-guided Bayesian Optimization) work:
 ```latex
-@article{prbo2020,
+@inproceedings{bopro2021,
 title   = {Bayesian Optimization with a Prior for the Optimum},
 author  = {Artur Souza and Luigi Nardi and Leonardo B. Oliveira and Kunle Olukotun and Marius Lindauer and Frank Hutter},
-journal = {arXiv preprint arXiv:2006.14608},
+journal = {European Conference on Machine Learning (ECML)},
 year    = {2021}
 } 
 ```
@@ -68,14 +68,14 @@ The prior can be defined as:
     "prior" : "estimate"
 }
 ```
-- A custom Gaussian distribution, with chosen mean and standard deviation. Users must also provide the means for the gaussian of each parameter. Optionally, users can also provide the standard deviation. If the standard deviations are not provided, HyperMapper will set the deviation to half of the parameters range for each parameter.
+- A custom Gaussian distribution, with chosen mean and standard deviation. Users must also provide the means for the gaussian of each parameter. Optionally, users can also provide the standard deviation. If the standard deviations are not provided, HyperMapper will set the deviation to half of the parameters range for each parameter. The user may also use Gaussian Mixtures by providing multiple Gaussian means and optionally deviations for each parameter.
 ```
-"custom_gaussian_prior_means": [3.1415]
-"custom_gaussian_prior_stds": [1]
 "x1": {
     "parameter_type" : "real",
     "values" : [-5, 10],
     "prior" : "custom_gaussian"
+    "custom_gaussian_prior_means": [3.1415]
+    "custom_gaussian_prior_stds": [1]
 }
 ```
 
