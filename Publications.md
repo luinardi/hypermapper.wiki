@@ -16,11 +16,11 @@ Practical design space exploration (MASCOTS 2019) - introducing HyperMapper prin
 
 - Prior-guided Bayesian Optimization - paper on HyperMapper's method for injecting user priors into Bayesian Optimization:
 ```latex
-@article{prbo2020,
-title={Prior-guided Bayesian Optimization},
-author={Artur Souza and Luigi Nardi and Leonardo B. Oliveira and Kunle Olukotun and Marius Lindauer and Frank Hutter},
-journal={arXiv preprint arXiv:2006.14608},
-year={2020}
+@inproceedings{bopro2021,
+title   = {Bayesian Optimization with a Prior for the Optimum},
+author  = {Artur Souza and Luigi Nardi and Leonardo B. Oliveira and Kunle Olukotun and Marius Lindauer and Frank Hutter},
+journal = {European Conference on Machine Learning (ECML)},
+year    = {2021}
 } 
 ```
 
