@@ -33,7 +33,7 @@ HyperMapper supports ```random sampling``` and ```standard latin hypercube``` as
 HyperMapper supports Gaussian Processes (```gaussian_process```) and Random Forests (```random_forest```) as models for Bayesian Optimization. The model can be selected with the ```optimization_model``` field:
 
 ```
-"optimization_model" = "bayesian_optimization"
+"optimization_model" = "gaussian_process"
 ```
 Gaussian Processes are more effective if the search space contains up to 10 input parameters and is continuous, i.e., contains only real parameters, for larger or discrete search spaces, the Random Forests model is recommended.
 
