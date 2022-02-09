@@ -73,8 +73,8 @@ The prior can be defined as:
 "x1": {
     "parameter_type" : "real",
     "values" : [-5, 10],
-    "prior" : "custom_gaussian"
-    "custom_gaussian_prior_means": [3.1415]
+    "prior" : "custom_gaussian",
+    "custom_gaussian_prior_means": [3.1415],
     "custom_gaussian_prior_stds": [1]
 }
 ```
