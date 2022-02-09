@@ -1,5 +1,5 @@
 Before running HyperMapper first setup a json configuration file.  
-The fields of this json file are defined [here](https://github.com/luinardi/hypermapper/blob/master/scripts/schema.json). 
+The fields of this json file are defined [here](https://github.com/luinardi/hypermapper/blob/master/hypermapper/schema.json). 
 
 ## How to setup a json input parameters file
 Follow this [example](https://github.com/luinardi/hypermapper/blob/master/example_scenarios/spatial/BlackScholes_scenario.json).
