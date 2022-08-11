@@ -14,9 +14,7 @@ Practical design space exploration (MASCOTS 2019) - introducing HyperMapper prin
 
 ### Other papers about HyperMapper and its applications 
 
-Papers on HyperMapper's method for injecting user priors into Bayesian Optimization:
-
-- $\pi$ BO: Augmenting Acquisition Functions with User Beliefs for Bayesian Optimization
+- $\pi$ BO: Augmenting Acquisition Functions with User Beliefs for Bayesian Optimization - paper on HyperMapper's method for injecting user priors into Bayesian Optimization
 ```
 @article{hvarfner2022pi,
   title={$$\backslash$pi $ BO: Augmenting Acquisition Functions with User Beliefs for Bayesian Optimization},
@@ -26,7 +24,7 @@ Papers on HyperMapper's method for injecting user priors into Bayesian Optimizat
 }
 ```
 
-- Bayesian Optimization with a Prior for the Optimum
+- Bayesian Optimization with a Prior for the Optimum - paper on HyperMapper's method for injecting user priors into Bayesian Optimization
 ```latex
 @inproceedings{bopro2021,
 title   = {Bayesian Optimization with a Prior for the Optimum},
