@@ -11,7 +11,7 @@ year={2022},
 @comment={https://openreview.net/forum?id=MMAeCXIa89}
 }
 ```
-PrBO's open-source code is released as part of HyperMapper. 
+πBO's open-source code is released as part of HyperMapper. 
 
 ### Usage example
 
