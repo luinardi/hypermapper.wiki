@@ -1,13 +1,15 @@
 HyperMapper allows users to inject their knowledge into the optimization process. This is done via a prior distribution that informs where in the input space the user expects to find "good" function values. During optimization, HyperMapper combines these priors with its probabilistic model to yield a posterior on "good" function values. The prior helps guide optimization towards "good" regions of the space and away from "bad" regions, speeding up convergence. Even if the prior is wrong, HyperMapper is robust and will still find "good" performing configurations.
 
-For more details on how HyperMapper leverages the prior knowledge during optimization, we refer to our PrBO (Prior-guided Bayesian Optimization) work:
+For more details on how HyperMapper leverages the prior knowledge during optimization, we refer to our in πBO: Augmenting Acquisition Functions with User Beliefs for Bayesian Optimization.
 ```latex
-@inproceedings{bopro2021,
-title   = {Bayesian Optimization with a Prior for the Optimum},
-author  = {Artur Souza and Luigi Nardi and Leonardo B. Oliveira and Kunle Olukotun and Marius Lindauer and Frank Hutter},
-journal = {European Conference on Machine Learning (ECML)},
-year    = {2021}
-} 
+@inproceedings{
+hvarfner2022pibo,
+title={{{PiBO}: Augmenting Acquisition Functions with User Beliefs for Bayesian Optimization}},
+author={Carl Hvarfner and Danny Stoll and Artur Souza and Luigi Nardi and Marius Lindauer and Frank Hutter},
+booktitle={International Conference on Learning Representations},
+year={2022},
+@comment={https://openreview.net/forum?id=MMAeCXIa89}
+}
 ```
 PrBO's open-source code is released as part of HyperMapper. 
 
